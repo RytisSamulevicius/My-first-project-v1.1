@@ -140,7 +140,8 @@ void ProgramosVeikimas()
           }
           ss << " " << exam;
 
-          studentas A(ss);
+          studentas A;
+          ss >> A;
 
           grupe.push_back(std::move(A));
           

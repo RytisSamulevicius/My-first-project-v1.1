@@ -54,6 +54,10 @@ bool NuskaitytiFaila(const std::string & failo_pavadinimas, T& grupe)
     {
         std::stringstream s(eilute);
         studentas S(s);
+
+        if (!(s >> S)) {
+            return false;
+        }
         grupe.push_back(std::move(S));
         
     }
