@@ -16,8 +16,8 @@ private:
   
 public:
 
-    studentas(): exam_(0), vid_rez_(0.0), med_rez_(0.0) {}
-    explicit studentas(std::istream& s);
+    studentas();
+    studentas(std::istream& s);
 
     ~studentas();
 

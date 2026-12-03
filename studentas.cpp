@@ -5,6 +5,13 @@
 #include <numeric>
 #include <stdexcept>
 
+studentas::studentas() : vardas_(""),
+                         pavarde_(""), 
+                         exam_(0),
+                         paz_(),
+                         vid_rez_(0.0), 
+                         med_rez_(0.0) {
+}
 studentas::studentas(std::istream & s) : studentas() {
     if (nuskaityti(s)) {
         skaiciuoti();
@@ -12,10 +19,16 @@ studentas::studentas(std::istream & s) : studentas() {
         throw std::runtime_error("Klaida nuskaityme.");
     }
 }
-
 studentas::~studentas() {
-}
+    vardas_.clear();
+    pavarde_.clear();
+    paz_.clear();
 
+    exam_ = 0;
+    vid_rez_ = 0.0;
+    med_rez_ = 0.0;
+
+}
 const std::string& studentas::getVardas() const {
     return vardas_;
 }
