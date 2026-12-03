@@ -19,6 +19,7 @@ public:
     studentas();
     studentas(std::istream& s);
     studentas(const studentas & other);
+    studentas& operator=(const studentas& other);
     ~studentas();
 
     const std::string& getVardas() const;

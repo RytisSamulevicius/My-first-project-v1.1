@@ -19,6 +19,27 @@ studentas::studentas(std::istream & s) : studentas() {
         throw std::runtime_error("Klaida nuskaityme.");
     }
 }
+studentas::studentas(const studentas & other) : vardas_(other.vardas_),
+                                                pavarde_(other.pavarde_),
+                                                paz_(other.paz_),
+                                                exam_(other.exam_),
+                                                vid_rez_(other.vid_rez_),
+                                                med_rez_(other.med_rez_) {
+}
+studentas& studentas::operator=(const studentas& other) {
+    if (this == &other) {
+        return *this;
+    } 
+    
+    vardas_ = other.vardas_;
+    pavarde_ = other.pavarde_;
+    paz_ = other.paz_;
+    exam_ = other.exam_;
+    vid_rez_ = other.vid_rez_;
+    med_rez_ = other.med_rez_;
+    
+    return *this;
+}
 studentas::~studentas() {
     vardas_.clear();
     pavarde_.clear();
