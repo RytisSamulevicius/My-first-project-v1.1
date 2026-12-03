@@ -30,7 +30,7 @@ studentas& studentas::operator=(const studentas& other) {
     if (this == &other) {
         return *this;
     } 
-    
+
     vardas_ = other.vardas_;
     pavarde_ = other.pavarde_;
     paz_ = other.paz_;
@@ -113,4 +113,30 @@ void studentas::skaiciuoti() {
 
     vid_rez_ = 0.4 * vidurkis + 0.6 * exam_;
     med_rez_ = 0.4 * mediana + 0.6 * exam_;
+}
+std::istream& operator>>(std::istream& is, studentas& s) {
+    std::string eilute;
+
+    if (!std::getline(is >> std::ws, eilute)) {
+        return is;
+    }
+    std::istringstream duomenys(eilute);
+    studentas temp;
+
+    if (!temp.nuskaityti(duomenys)) {
+        is.setstate(std::ios::failbit);
+        return is;
+    }
+    temp.skaiciuoti();
+    s = temp;
+
+    return is;
+}
+std::ostream& operator<<(std::ostream& isvestis, const studentas& A) {
+    isvestis std::left
+        << std::setw(15) << A.vardas_
+        << std::setw(15) << A.pavarde_
+        << std::setw(10) << std::fixed << std::setprecision(2) << A.vid_rez_
+        << std::setw(10) << std::fixed << std::setprecision(2) << A.med_rez_;
+    return isvestis;
 }

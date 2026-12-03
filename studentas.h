@@ -34,6 +34,7 @@ public:
     void skaiciuoti();
 
     friend std::istream& operator>>(std::istream& is, studentas& s);
+    friend std::ostream& operator<<(std::ostream& isvestis, const studentas& s);
 
 };
 
