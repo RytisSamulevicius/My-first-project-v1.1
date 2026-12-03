@@ -33,6 +33,8 @@ public:
     bool nuskaityti(std::istream& s);
     void skaiciuoti();
 
+    friend std::istream& operator>>(std::istream& is, studentas& s);
+
 };
 
 #endif // STUDENTAS_H
