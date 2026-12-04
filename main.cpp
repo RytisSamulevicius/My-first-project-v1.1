@@ -509,7 +509,7 @@ void demonstruotiZmogus()
 {
     std::cout << "\n=== Demonstracija: Zmogus klase ===\n";
 
-   studentas A;
+    studentas A;
     std::stringstream ss;
     ss << "Jonas Jonaitis 8 9 10";
     ss >> A;

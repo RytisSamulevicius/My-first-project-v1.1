@@ -65,7 +65,7 @@ string pasirinktiFaila()
             case 0:
                 return "";
             default:
-                cout << "Neteisingas pasirinkimas. Pasirinkite nuo 0 iki 5.\n";
+                cout << "Neteisingas pasirinkimas. Pasirinkite nuo 0 iki 6.\n";
          }
     }    
 }
