@@ -1,14 +1,13 @@
 #ifndef STUDENTAS_H
 #define STUDENTAS_H
 
+#include "zmogus.h"
 #include <string>
 #include <vector>
 #include <iosfwd>
 
-class studentas {
+class studentas : public Zmogus {
 private:
-    std::string vardas_;
-    std::string pavarde_;
     std::vector<int> paz_;
     int exam_;
     double vid_rez_;
@@ -32,6 +31,8 @@ public:
 
     bool nuskaityti(std::istream& s);
     void skaiciuoti();
+
+    void informacija() const override;
 
     friend std::istream& operator>>(std::istream& is, studentas& s);
     friend std::ostream& operator<<(std::ostream& isvestis, const studentas& s);

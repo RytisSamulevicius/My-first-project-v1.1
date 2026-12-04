@@ -13,8 +13,8 @@ public:
 
     virtual ~Zmogus();
 
-    std::string getVardas() const;
-    std::string getPavarde() const;
+    const std::string& getVardas() const;
+    const std::string& getPavarde() const;
 
     virtual void informacija() const = 0;
 };
