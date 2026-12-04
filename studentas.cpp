@@ -6,8 +6,7 @@
 #include <stdexcept>
 #include <iomanip>
 
-studentas::studentas() : vardas_(""),
-                         pavarde_(""), 
+studentas::studentas() : Zmogus("", ""),
                          exam_(0),
                          paz_(),
                          vid_rez_(0.0), 
@@ -20,8 +19,7 @@ studentas::studentas(std::istream & s) : studentas() {
         throw std::runtime_error("Klaida nuskaityme.");
     }
 }
-studentas::studentas(const studentas & other) : vardas_(other.vardas_),
-                                                pavarde_(other.pavarde_),
+studentas::studentas(const studentas & other) : Zmogus(other.getVardas(), other.getPavarde()),
                                                 paz_(other.paz_),
                                                 exam_(other.exam_),
                                                 vid_rez_(other.vid_rez_),
@@ -32,8 +30,8 @@ studentas& studentas::operator=(const studentas& other) {
         return *this;
     } 
 
-    vardas_ = other.vardas_;
-    pavarde_ = other.pavarde_;
+    Zmogus::operator=(other);
+
     paz_ = other.paz_;
     exam_ = other.exam_;
     vid_rez_ = other.vid_rez_;
@@ -42,8 +40,7 @@ studentas& studentas::operator=(const studentas& other) {
     return *this;
 }
 studentas::~studentas() {
-    vardas_.clear();
-    pavarde_.clear();
+    Zmogus::~Zmogus();
     paz_.clear();
 
     exam_ = 0;

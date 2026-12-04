@@ -15,3 +15,13 @@ const std::string& Zmogus::getVardas() const {
 const std::string& Zmogus::getPavarde() const {
     return pavarde_;
 }
+Zmogus& Zmogus::operator=(const Zmogus& other) {
+    if (this == &other) {
+        return *this;
+    }
+
+    vardas_ = other.vardas_;
+    pavarde_ = other.pavarde_;
+
+    return *this;
+}

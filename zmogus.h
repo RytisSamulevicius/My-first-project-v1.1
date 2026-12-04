@@ -10,6 +10,7 @@ private:
 
 public:
     Zmogus(const std::string& vardas, const std::string& pavarde);
+    Zmogus& operator = (const Zmogus& other);
 
     virtual ~Zmogus();
 
