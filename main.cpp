@@ -518,8 +518,8 @@ void demonstruotiZmogus()
 
     std::cout << "\nInformacija apie zmogu:\n";
     zmogus->informacija();
-    
-    std::cout << "\n";
+
+    std::cout << "\n\n";
 }
 int main()
 {
