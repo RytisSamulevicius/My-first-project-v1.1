@@ -21,8 +21,6 @@ public:
     studentas& operator=(const studentas& other);
     ~studentas();
 
-    const std::string& getVardas() const;
-    const std::string& getPavarde() const;
     const std::vector<int>& getPaz() const;
 
     int getExam() const;

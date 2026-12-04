@@ -505,9 +505,26 @@ void demonstruotiRuleOfThree()
     std::cout << "\nDestruktorius bus iskviestas automatiskai.\n";
 
 }
+void demonstruotiZmogus()
+{
+    std::cout << "\n=== Demonstracija: Zmogus klase ===\n";
+
+   studentas A;
+    std::stringstream ss;
+    ss << "Jonas Jonaitis 8 9 10";
+    ss >> A;
+
+    Zmogus* zmogus = &A;
+
+    std::cout << "\nInformacija apie zmogu:\n";
+    zmogus->informacija();
+    
+    std::cout << "\n";
+}
 int main()
 {
     demonstruotiRuleOfThree();
+    demonstruotiZmogus();
     int pasirinkimas;
 
     cout << "Pasirinkite konteineri:\n";

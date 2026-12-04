@@ -70,22 +70,17 @@ string pasirinktiFaila()
     }    
 }
 void printas(std::ostream& isvestis, const studentas& A, int pasirinkimas, int w_vardas, int w_pavarde){
-    if (pasirinkimas == 3)
-    {
-        isvestis << A << "\n";
-        return;
-    }
-
+    
     isvestis << "|" << left << setw(w_vardas) << A.getVardas()
         << "|"
         << left << setw(w_pavarde) << A.getPavarde();
 
     isvestis << fixed << setprecision(2);
-    if (pasirinkimas == 1)
+    if (pasirinkimas == 1 || pasirinkimas == 3)
     {
         isvestis << "|" << right << setw(10) << A.getVidRez();
     }
-    else if (pasirinkimas == 2)
+    if (pasirinkimas == 2 || pasirinkimas == 3)
     {
         isvestis << "|" << right << setw(10) << A.getMedRez();
     }
