@@ -69,17 +69,27 @@ string pasirinktiFaila()
          }
     }    
 }
-void printas(std::ofstream& failas, const studentas& A, int pasirinkimas, int w_vardas, int w_pavarde){
-    failas <<"|"<<left<<setw(w_vardas)<<A.getVardas()<<"|"<<left<<setw(w_pavarde)<<A.getPavarde();
-    failas <<std::fixed<<std::setprecision(2);
-    if (pasirinkimas==1)
-        failas<<"|"<<right<<setw(10)<<std::fixed<<std::setprecision(2)<<A.getVidRez();
-    else if (pasirinkimas == 2)
-        failas <<"|"<<right<<setw(10)<<std::fixed<<std::setprecision(2)<<A.getMedRez();
-    else
-         failas<<"|"<<right<<setw(10)<<A.getVidRez()<<"|"<<right<<setw(10)<<A.getMedRez();
+void printas(std::ostream& isvestis, const studentas& A, int pasirinkimas, int w_vardas, int w_pavarde){
+    if (pasirinkimas == 3)
+    {
+        isvestis << A << "\n";
+        return;
+    }
 
-    failas<<"|\n";
+    isvestis << "|" << left << setw(w_vardas) << A.getVardas()
+        << "|"
+        << left << setw(w_pavarde) << A.getPavarde();
+
+    isvestis << fixed << setprecision(2);
+    if (pasirinkimas == 1)
+    {
+        isvestis << "|" << right << setw(10) << A.getVidRez();
+    }
+    else if (pasirinkimas == 2)
+    {
+        isvestis << "|" << right << setw(10) << A.getMedRez();
+    }
+    isvestis << "|\n";
 }
 bool lygintiPagalVarda(const studentas& a, const studentas& b) {
     return a.getVardas() < b.getVardas();

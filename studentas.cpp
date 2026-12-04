@@ -4,6 +4,7 @@
 #include <algorithm>
 #include <numeric>
 #include <stdexcept>
+#include <iomanip>
 
 studentas::studentas() : vardas_(""),
                          pavarde_(""), 
@@ -133,10 +134,15 @@ std::istream& operator>>(std::istream& is, studentas& s) {
     return is;
 }
 std::ostream& operator<<(std::ostream& isvestis, const studentas& A) {
-    isvestis std::left
-        << std::setw(15) << A.vardas_
-        << std::setw(15) << A.pavarde_
+    isvestis << "|"
+        << std::left << std::setw(9) << A.vardas_
+        << "|"
+        << std::left << std::setw(10) << A.pavarde_
+        << "|"
         << std::setw(10) << std::fixed << std::setprecision(2) << A.vid_rez_
-        << std::setw(10) << std::fixed << std::setprecision(2) << A.med_rez_;
+        << "|"
+        << std::setw(10) << std::fixed << std::setprecision(2) << A.med_rez_
+        << "|";
+
     return isvestis;
 }

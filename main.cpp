@@ -201,27 +201,54 @@ else if (meniu == 4)
         cout << "Nepavyko sukurti rezultatai.txt failo.\n";
         continue;
     }
+    cout << "\nStudentu duom.: \n";
     rezultatufailas<<"\nStudentu duom.: \n";
+
+    cout<<"|"<<left<<setw(w_vardas)<<"Vardas"<<"|"<<left<<setw(w_pavarde)<<"Pavarde";
     rezultatufailas<<"|"<<left<<setw(w_vardas)<<"Vardas"<<"|"<<left<<setw(w_pavarde)<<"Pavarde";
-    if (pasirinkimas==1)
+
+    if (pasirinkimas==1) {
+        cout<<"|"<<right<<setw(10)<<"Gal.(vid)";
         rezultatufailas<<"|"<<right<<setw(10)<<"Gal.(vid)";
-    else if (pasirinkimas==2)
+    }
+        
+    else if (pasirinkimas==2) {
+        cout<<"|"<<right<<setw(10)<<"Gal.(med)";
         rezultatufailas<<"|"<<right<<setw(10)<<"Gal.(med)";
-    else
+    }
+    else {
+        cout<<"|"<<right<<setw(10)<<"Gal.(vid)"<<"|"<<right<<setw(10)<<"Gal.(med)";
         rezultatufailas<<"|"<<right<<setw(10)<<"Gal.(vid)"<<"|"<<right<<setw(10)<<"Gal.(med)";
+    }
+
+    cout<<"|\n";
     rezultatufailas<<"|\n";
 
-    int br = w_vardas + w_pavarde + 10 + 3;
-    int br1= w_vardas + w_pavarde + 10 + 10 + 4;
+    int br = w_vardas + w_pavarde + 10 + 2;
+    int br1= w_vardas + w_pavarde + 10 + 10 + 3;
+
+    cout <<"|";
+    rezultatufailas<<"|";
 
     if (pasirinkimas==1 || pasirinkimas==2) {
-        for (int i=0;i<br;i++) rezultatufailas<<"-";
+        for (int i=0;i<br;i++) {
+            cout<<"-";
+            rezultatufailas<<"-";
+        }
     } else {
-         for (int i=0;i<br1;i++) rezultatufailas<<"-";
+         for (int i=0;i<br1;i++) {
+            cout<<"-";
+            rezultatufailas<<"-";
+        }
     }
+    cout<<"|\n";
     rezultatufailas<<"|\n";
 
-    for(const studentas& B:grupe) printas(rezultatufailas, B, pasirinkimas, w_vardas, w_pavarde);
+    for(const studentas& B:grupe)
+    {
+        printas(cout, B, pasirinkimas, w_vardas, w_pavarde);
+        printas(rezultatufailas, B, pasirinkimas, w_vardas, w_pavarde);
+    } 
     rezultatufailas.close();
     cout << "Rezultatai issaugoti faile rezultatai.txt\n";
    }
@@ -453,8 +480,34 @@ else if (meniu == 4)
    } 
   }
 }
+void demonstruotiRuleOfThree()
+{
+    std::cout << "\n=== Demonstracija: Rule of Three ===\n";
+
+    studentas A;
+
+    std::stringstream ss;
+    ss << "Jonas Jonaitis 8 9 10";
+
+    ss >> A;
+
+    studentas B(A);
+
+    std::cout << "\nKopijavimo konstruktorius:\n";
+    std::cout << B << "\n";
+
+    studentas C;
+    C = A;
+
+    std::cout << "\nKopijavimo priskyrimo operatorius:\n";
+    std::cout << C << "\n";
+
+    std::cout << "\nDestruktorius bus iskviestas automatiskai.\n";
+
+}
 int main()
 {
+    demonstruotiRuleOfThree();
     int pasirinkimas;
 
     cout << "Pasirinkite konteineri:\n";

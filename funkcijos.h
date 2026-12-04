@@ -23,7 +23,7 @@ using std::setprecision;
 #include "studentas.h"
 
 std::string pasirinktiFaila();
-void printas(std::ofstream& failas, const studentas& A, int pasirinkimas, int w_vardas, int w_pavarde);
+void printas(std::ostream& isvestis, const studentas& A, int pasirinkimas, int w_vardas, int w_pavarde);
 bool lygintiPagalVarda(const studentas& a, const studentas& b);
 bool lygintiPagalPavarde(const studentas& a, const studentas& b);
 bool lygintiPagalGalutiniBala(const studentas& a, const studentas& b, int pasirinkimas);
@@ -53,7 +53,7 @@ bool NuskaitytiFaila(const std::string & failo_pavadinimas, T& grupe)
     while(std::getline(buferis, eilute))
     {
         std::stringstream s(eilute);
-        studentas S(s);
+        studentas S;
 
         if (!(s >> S)) {
             return false;
