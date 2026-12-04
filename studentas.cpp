@@ -5,6 +5,7 @@
 #include <numeric>
 #include <stdexcept>
 #include <iomanip>
+#include <iostream>
 
 studentas::studentas() : Zmogus("", ""),
                          exam_(0),
@@ -40,19 +41,12 @@ studentas& studentas::operator=(const studentas& other) {
     return *this;
 }
 studentas::~studentas() {
-    Zmogus::~Zmogus();
     paz_.clear();
 
     exam_ = 0;
     vid_rez_ = 0.0;
     med_rez_ = 0.0;
 
-}
-const std::string& studentas::getVardas() const {
-    return vardas_;
-}
-const std::string& studentas::getPavarde() const {
-    return pavarde_;
 }
 const std::vector<int>& studentas::getPaz() const {
     return paz_;
@@ -67,9 +61,14 @@ double studentas::getMedRez() const {
     return med_rez_;
 }   
 bool studentas::nuskaityti(std::istream& s) {
-    if (!(s >> vardas_ >> pavarde_)) {
+    std::string vardas, pavarde;
+
+    if (!(s >> vardas >> pavarde)) {
         return false;
     }
+    setVardas(vardas);
+    setPavarde(pavarde);
+
     std::vector<int> rezultatai;
 
     int x;
@@ -132,9 +131,9 @@ std::istream& operator>>(std::istream& is, studentas& s) {
 }
 std::ostream& operator<<(std::ostream& isvestis, const studentas& A) {
     isvestis << "|"
-        << std::left << std::setw(9) << A.vardas_
+        << std::left << std::setw(9) << A.getVardas()
         << "|"
-        << std::left << std::setw(10) << A.pavarde_
+        << std::left << std::setw(10) << A.getPavarde()
         << "|"
         << std::setw(10) << std::fixed << std::setprecision(2) << A.vid_rez_
         << "|"
@@ -142,4 +141,7 @@ std::ostream& operator<<(std::ostream& isvestis, const studentas& A) {
         << "|";
 
     return isvestis;
+}
+void studentas::informacija() const {
+    std::cout << getVardas() << " " << getPavarde();
 }
