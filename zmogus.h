@@ -1,0 +1,20 @@
+#ifndef ZMOGUS_H
+#define ZMOGUS_H
+
+#include <string>
+
+class Zmogus {
+private:
+    std::string vardas_;
+    std::string pavarde_;
+
+public:
+    Zmogus(const std::string& vardas, const std::string& pavarde);
+
+    virtual ~Zmogus();
+
+    std::string getVardas() const;
+    std::string getPavarde() const;
+
+    virtual void informacija() const = 0;
+};
