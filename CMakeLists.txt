@@ -10,4 +10,5 @@ add_executable(programa
     funkcijos.cpp
     generavimas.cpp
     studentas.cpp
+    zmogus.cpp
 )
