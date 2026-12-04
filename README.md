@@ -243,3 +243,140 @@ macOS arba Linux sistemose:
 ```
 
 Windows sistemoje vykdomojo failo vieta priklauso nuo naudojamo generatoriaus ir kompiliavimo aplinkos.
+
+# V1.2 – Rule of Three ir perdengti įvesties bei išvesties operatoriai
+
+Šioje versijoje `studentas` klasė papildyta **Rule of Three** principais bei perdengtais įvesties ir išvesties operatoriais. Įgyvendintas kopijavimo konstruktorius, kopijavimo priskyrimo operatorius ir destruktorius. Taip pat realizuoti `operator>>` ir `operator<<`, leidžiantys patogiau nuskaityti bei išvesti studentų duomenis.
+
+---
+
+## 1. Rule of Three įgyvendinimas
+
+`studentas` klasėje įgyvendinti trys pagrindiniai metodai:
+
+- **Kopijavimo konstruktorius (`studentas(const studentas& other)`)** – sukuria naują objektą, nukopijuodamas kito objekto duomenis.
+- **Kopijavimo priskyrimo operatorius (`operator=`)** – leidžia nukopijuoti vieno jau egzistuojančio objekto duomenis į kitą objektą. Prieš kopijuojant patikrinama, ar objektas nepriskiria pats savęs.
+- **Destruktorius (`~studentas()`)** – automatiškai iškviečiamas pasibaigus objekto gyvavimo laikui.
+
+Šie metodai užtikrina tinkamą objektų kopijavimo ir jų gyvavimo pabaigos valdymą.
+
+**Rule of Three demonstracija:**
+
+<img width="636" height="264" alt="Rule of Three demonstracija" src="https://github.com/user-attachments/assets/73153e68-8179-4970-9719-6af2bf537080" />
+
+---
+
+## 2. Perdengtas įvesties operatorius (`operator>>`)
+
+Įvesties operatorius `operator>>` skirtas studento duomenims nuskaityti iš įvesties srauto. Jis leidžia naudoti tą pačią duomenų nuskaitymo logiką skirtingais programos veikimo atvejais.
+
+Operatorius nuskaito duomenų eilutę, ją išanalizuoja, užpildo studento objektą ir apskaičiuoja galutinį vidurkį bei medianą.
+
+### 2.1. Duomenų įvedimas rankiniu būdu
+
+Pasirinkus rankinį duomenų įvedimą, vartotojas pats įveda studento vardą, pavardę, namų darbų pažymius ir egzamino pažymį.
+
+Surinkti duomenys perduodami į `stringstream` objektą, iš kurio, naudojant perdengtą operatorių `operator>>`, užpildomas studento objektas.
+
+**Rezultatų išvedimas į ekraną, naudojant rankinį pažymių įvedimą:**
+
+<img width="640" height="186" alt="Rankiniu būdu įvestų rezultatų išvedimas į ekraną" src="https://github.com/user-attachments/assets/8d4d427b-63c0-42f0-b38b-2c46d17c67c3" />
+
+**Rezultatų įrašymas į failą, naudojant rankinį pažymių įvedimą:**
+
+<img width="676" height="286" alt="Rankiniu būdu įvestų rezultatų įrašymas į failą" src="https://github.com/user-attachments/assets/aefc90dd-764d-4fa2-9cce-0f007f459c8a" />
+
+### 2.2. Automatinis duomenų generavimas
+
+Pasirinkus automatinį generavimą, programa pati sugeneruoja studentų namų darbų ir egzamino pažymius. Pažymiai generuojami atsitiktinai, o gauti duomenys perduodami į `stringstream` objektą.
+
+Toliau, kaip ir rankinio įvedimo atveju, studento objektas užpildomas naudojant perdengtą operatorių `operator>>`.
+
+**Rezultatų išvedimas į ekraną, naudojant automatinį pažymių generavimą:**
+
+<img width="638" height="246" alt="Automatiškai sugeneruotų rezultatų išvedimas į ekraną" src="https://github.com/user-attachments/assets/2faac80f-76d0-430a-99e5-db6d672a439a" />
+
+**Rezultatų įrašymas į failą, naudojant automatinį pažymių generavimą:**
+
+<img width="654" height="346" alt="Automatiškai sugeneruotų rezultatų įrašymas į failą" src="https://github.com/user-attachments/assets/c7586a39-c599-49fa-b1ee-80739303342d" />
+
+### 2.3. Duomenų nuskaitymas iš failo
+
+Pasirinkus duomenų nuskaitymą iš failo, programa nuskaito jame esančius studentų duomenis. Kiekvieno studento duomenys perduodami įvesties operatoriui `operator>>`, kuris juos išanalizuoja ir užpildo studento objektą.
+
+**Rezultatų išvedimas į ekraną, nuskaičius duomenis iš failo `kursiokai.txt`:**
+
+<img width="656" height="268" alt="Iš failo nuskaitytų rezultatų išvedimas" src="https://github.com/user-attachments/assets/61a52d8d-11b8-4df0-ace1-f508b6b9f249" />
+
+**Papildomas duomenų nuskaitymo iš failo pavyzdys:**
+
+<img width="620" height="398" alt="Papildomas duomenų nuskaitymo pavyzdys" src="https://github.com/user-attachments/assets/b409a57c-8f35-4238-af5b-9ce1c92f2198" />
+
+---
+
+## 3. Perdengtas išvesties operatorius (`operator<<`)
+
+Išvesties operatorius `operator<<` skirtas studento duomenims išvesti. Jis pateikia studento vardą, pavardę, galutinį vidurkį ir medianą nustatytu lentelės formatu.
+
+Vienas iš šio operatoriaus privalumų – galimybė naudoti tą pačią išvedimo logiką tiek ekrane, tiek įrašant duomenis į failą. Tam tereikia perduoti atitinkamą išvesties srautą.
+
+### 3.1. Rezultatų išvedimas į ekraną
+
+Rezultatų išvedimui į ekraną naudojamas `cout` srautas kartu su perdengtu operatoriumi:
+
+```cpp
+cout << A;
+```
+
+Tokiu būdu studento duomenys išvedami į terminalą tvarkingu lentelės formatu.
+
+**Rezultatų išvedimas naudojant `operator<<`:**
+
+<img width="648" height="264" alt="image" src="https://github.com/user-attachments/assets/d09f9aba-85eb-4a4f-8ef2-7355e53e2b11" />
+
+
+### 3.2. Rezultatų įrašymas į failą
+
+Rezultatų įrašymui į failą naudojamas `ofstream` srautas kartu su tuo pačiu perdengtu operatoriumi:
+
+```cpp
+failas << A;
+```
+
+Šiuo atveju studento duomenys įrašomi į tekstinį failą. Kadangi naudojamas tas pats `operator<<`, išlaikomas vienodas rezultatų pateikimo formatas.
+
+**Rezultatų įrašymas į failą naudojant `operator<<`:**
+
+<img width="800" height="414" alt="Rezultatų įrašymas į failą naudojant operator" src="https://github.com/user-attachments/assets/e6e778dd-209b-431f-b4fa-99b1028344b6" />
+
+---
+
+## 4. Perdengtų operatorių panaudojimo apibendrinimas
+
+| **Atliekamas veiksmas** | **Perdengtas operatorius** | **Kodo pavyzdys** |
+|:---|:---:|:---:|
+| Rankinis duomenų įvedimas | `operator>>` | `ss >> A;` |
+| Automatinis pažymių generavimas | `operator>>` | `ss >> A;` |
+| Duomenų nuskaitymas iš failo | `operator>>` | `s >> A;` |
+| Rezultatų išvedimas į ekraną | `operator<<` | `cout << A;` |
+| Rezultatų įrašymas į failą | `operator<<` | `failas << A;` |
+
+**Apibendrinimas:** `operator>>` naudojamas studentų duomenims nuskaityti iš skirtingų įvesties srautų, o `operator<<` – rezultatams pateikti ekrane arba įrašyti į failą. Taip užtikrinamas vienodas ir patogus duomenų apdorojimas.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
