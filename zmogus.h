@@ -23,3 +23,4 @@ public:
 
     virtual void informacija() const = 0;
 };
+#endif // ZMOGUS_H
