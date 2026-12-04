@@ -363,6 +363,228 @@ failas << A;
 
 **Apibendrinimas:** `operator>>` naudojamas studentų duomenims nuskaityti iš skirtingų įvesties srautų, o `operator<<` – rezultatams pateikti ekrane arba įrašyti į failą. Taip užtikrinamas vienodas ir patogus duomenų apdorojimas.
 
+# V1.5 – Abstrakti klasė, paveldėjimas ir polimorfizmas
+
+## 1. Projekto aprašymas
+
+Šioje projekto versijoje programa „Studentų įvertinimai“ papildyta objektinio programavimo principais – abstrakčia klase, paveldėjimu ir polimorfizmu.
+
+Ankstesnėje v1.2 versijoje buvo realizuotas Rule of Three principas bei perdengti įvesties ir išvesties operatoriai `>>` ir `<<`. V1.5 versijoje ši struktūra išplėsta sukuriant abstrakčią bazinę klasę `Zmogus`, iš kurios paveldima `studentas` klasė.
+
+## 2. V1.5 versijos pakeitimai
+
+Pagrindiniai šios versijos pakeitimai:
+
+- Sukurta abstrakti bazinė klasė `Zmogus`.
+- Klasė `studentas` paveldi `Zmogus` klasę.
+- Įgyvendintas polimorfizmas naudojant virtualų metodą `informacija()`.
+- Išsaugotas v1.2 versijoje realizuotas Rule of Three principas.
+- Išsaugoti perdengti įvesties ir išvesties operatoriai `>>` ir `<<`.
+- Išlaikytos ankstesnės programos funkcijos: duomenų įvedimas, nuskaitymas iš failų, rezultatų skaičiavimas, rikiavimas ir studentų skirstymas.
+
+## 3. Abstrakti bazinė klasė `Zmogus`
+
+V1.5 versijoje sukurta abstrakti bazinė klasė `Zmogus`, kurioje saugomi bendri žmogaus duomenys:
+
+- Vardas (`vardas_`).
+- Pavardė (`pavarde_`).
+
+Klasėje realizuoti konstruktorius, destruktorius, kopijavimo priskyrimo operatorius bei vardui ir pavardei gauti skirti metodai.
+
+Taip pat apibrėžtas grynai virtualus metodas:
+
+```cpp
+virtual void informacija() const = 0;
+```
+
+Dėl šio metodo `Zmogus` klasė tampa abstrakti. Tai reiškia, kad negalima tiesiogiai sukurti šios klasės objekto. Jos paskirtis – būti bazine klase kitoms klasėms.
+
+Pavyzdžiui:
+
+```cpp
+// Zmogus A; 
+// Klaida: negalima sukurti abstrakcios klases objekto.
+```
+
+## 4. Paveldėjimas – `studentas` klasė
+
+Klasė `studentas` paveldi abstrakčią `Zmogus` klasę:
+
+```cpp
+class studentas : public Zmogus
+```
+
+Tai leidžia `studentas` klasei naudoti bazinės klasės duomenis ir viešuosius metodus.
+
+`studentas` klasėje saugomi papildomi duomenys:
+
+- Pažymių vektorius (`paz_`).
+- Egzamino pažymys (`exam_`).
+- Galutinis vidurkio rezultatas (`vid_rez_`).
+- Galutinis medianos rezultatas (`med_rez_`).
+
+Išvestinėje klasėje realizuotas bazinėje klasėje apibrėžtas virtualus metodas:
+
+```cpp
+void informacija() const override;
+```
+
+Jo realizacija:
+
+```cpp
+void studentas::informacija() const {
+    std::cout << getVardas() << " " << getPavarde();
+}
+```
+
+Šis metodas išveda studento vardą ir pavardę.
+
+## 5. Polimorfizmas
+
+Polimorfizmas realizuojamas naudojant bazinės klasės rodyklę, kuri nurodo į išvestinės klasės objektą.
+
+Pavyzdys iš programos:
+
+```cpp
+studentas A;
+
+std::stringstream ss("Jonas Jonaitis 8 9 10");
+ss >> A;
+
+Zmogus* zmogus = &A;
+
+zmogus->informacija();
+```
+
+Šiuo atveju:
+
+1. Sukuriamas `studentas` objektas.
+2. Į objektą nuskaitomi Jono duomenys.
+3. Sukuriama `Zmogus` tipo rodyklė, nurodanti į `studentas` objektą.
+4. Per bazinės klasės rodyklę iškviečiamas išvestinės klasės metodas `informacija()`.
+
+Taip parodoma, kad bazinės klasės rodyklė gali pasiekti išvestinės klasės realizuotą virtualų metodą.
+
+## 6. Rule of Three principas
+
+V1.5 versijoje išsaugotas ankstesnėje v1.2 versijoje įgyvendintas Rule of Three principas.
+
+Kadangi `studentas` klasė naudoja `std::vector<int>` ir paveldi duomenis iš `Zmogus`, kopijuojant objektus būtina tinkamai nukopijuoti tiek bazinės, tiek išvestinės klasės duomenis.
+
+Realizuoti trys metodai:
+
+### 6.1. Kopijavimo konstruktorius
+
+```cpp
+studentas::studentas(const studentas& other)
+    : Zmogus(other.getVardas(), other.getPavarde()),
+      paz_(other.paz_),
+      exam_(other.exam_),
+      vid_rez_(other.vid_rez_),
+      med_rez_(other.med_rez_) {}
+```
+
+Kopijavimo konstruktorius sukuria naują objektą, nukopijuodamas kito objekto duomenis.
+
+Nukopijuojami:
+- Bazinės klasės vardas ir pavardė.
+- Pažymių vektorius.
+- Egzamino pažymys.
+- Apskaičiuoti rezultatai.
+
+### 6.2. Kopijavimo priskyrimo operatorius
+
+```cpp
+studentas& studentas::operator=(const studentas& other) {
+    if (this == &other) return *this;
+
+    Zmogus::operator=(other);
+    paz_ = other.paz_;
+    exam_ = other.exam_;
+    vid_rez_ = other.vid_rez_;
+    med_rez_ = other.med_rez_;
+
+    return *this;
+}
+```
+
+Šis operatorius leidžia vienam jau egzistuojančiam objektui priskirti kito objekto duomenis.
+
+Pirmiausia patikrinama, ar objektas nepriskiria pats sau. Tuomet nukopijuojami bazinės ir išvestinės klasės duomenys.
+
+### 6.3. Destruktorius
+
+```cpp
+studentas::~studentas() {
+    paz_.clear();
+    exam_ = 0;
+    vid_rez_ = 0.0;
+    med_rez_ = 0.0;
+}
+```
+
+Destruktorius iškviečiamas automatiškai, kai objektas sunaikinamas.
+
+Jis užbaigia objekto gyvavimo laiką. `std::vector` atmintį atlaisvina automatiškai, todėl atskiro rankinio atminties atlaisvinimo nereikia.
+
+## 7. Rule of Three demonstracija
+
+Programoje pateikiama Rule of Three demonstracija.
+
+Jos metu:
+- Sukuriamas pradinis objektas `A`.
+- Objektas `B` sukuriamas naudojant kopijavimo konstruktorių.
+- Objektui `C` duomenys priskiriami naudojant kopijavimo priskyrimo operatorių.
+
+Objektams išeinant iš funkcijos veikimo srities automatiškai iškviečiami jų destruktoriai.
+
+## 8. Programos paleidimas
+
+Projektas kompiliuojamas naudojant CMake.
+
+Norint sukompiliuoti Release režimu, terminale reikia vykdyti:
+
+```bash
+cmake -S . -B build-v1.5 -DCMAKE_BUILD_TYPE=Release
+cmake --build build-v1.5
+```
+
+Programos paleidimas:
+
+```bash
+./build-v1.5/programa
+```
+
+## 9. Testavimas ir demonstracijos
+
+### 9.1. Rule of Three ir Zmogus klasės demonstracija
+
+Šioje nuotraukoje pateikiama Rule of Three demonstracija bei informacijos apie žmogų išvedimas. 
+
+<img width="958" height="420" alt="image" src="https://github.com/user-attachments/assets/10833e0d-2f76-4905-86e1-a5badc467ee8" />
+
+
+### 9.2. Abstrakčios klasės patikrinimas
+
+Atskirai patikrinama, ar galima sukurti abstrakčios `Zmogus` klasės objektą. Bandant sukurti objektą `Zmogus A`, kompiliatorius pateikia klaidą, nes klasė turi grynai virtualų metodą `informacija()`.
+
+<img width="884" height="118" alt="image" src="https://github.com/user-attachments/assets/2fffe929-586f-42f2-88d4-2dc4aee317a8" />
+
+
+### 9.3. Veikianti programa
+
+Pateikiama veikiančios programos ekrano nuotrauka, kurioje pasirenkamas `vector` konteineris ir parodomas pagrindinis programos meniu.
+
+<img width="1864" height="1182" alt="image" src="https://github.com/user-attachments/assets/16c68c4a-9dff-4273-9398-4fb36bcc9f8c" />
+
+
+## 10. Išvada
+
+V1.5 versijoje programa papildyta abstrakčios klasės, paveldėjimo ir polimorfizmo principais.
+
+Sukurta abstrakti bazinė klasė `Zmogus`, iš kurios paveldi `studentas` klasė. Įgyvendintas virtualus metodas `informacija()`, leidžiantis naudoti polimorfizmą.
+
+Taip pat išsaugotas v1.2 versijoje realizuotas Rule of Three principas ir perdengti įvesties bei išvesties operatoriai.
 
 
 
