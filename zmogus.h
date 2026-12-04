@@ -8,6 +8,10 @@ private:
     std::string vardas_;
     std::string pavarde_;
 
+protected:
+    void setVardas(const std::string& vardas);
+    void setPavarde(const std::string& pavarde);
+    
 public:
     Zmogus(const std::string& vardas, const std::string& pavarde);
     Zmogus& operator = (const Zmogus& other);
