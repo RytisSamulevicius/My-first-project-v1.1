@@ -41,6 +41,7 @@ studentas& studentas::operator=(const studentas& other) {
     return *this;
 }
 studentas::~studentas() {
+    std::cout << "Sunaikimas studentas: " << getVardas() << " " << getPavarde() << std::endl;
     paz_.clear();
 
     exam_ = 0;
