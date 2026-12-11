@@ -5,7 +5,7 @@
 #include <numeric>
 #include <stdexcept>
 #include <iomanip>
-
+#include <iostream>
 studentas::studentas() : vardas_(""),
                          pavarde_(""), 
                          exam_(0),
@@ -42,6 +42,7 @@ studentas& studentas::operator=(const studentas& other) {
     return *this;
 }
 studentas::~studentas() {
+    std::cout << "Sunaikimas studentas: " << vardas_ << " " << pavarde_ << "\n";
     vardas_.clear();
     pavarde_.clear();
     paz_.clear();
