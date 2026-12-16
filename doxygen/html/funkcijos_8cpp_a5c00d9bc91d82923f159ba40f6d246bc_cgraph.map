@@ -1,0 +1,14 @@
+<map id="rikiuotiStudentus" name="rikiuotiStudentus">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,67,124,92"/>
+<area shape="poly" id="edge7_Node000001_Node000001" title=" " alt="" coords="34,67,29,58,33,48,45,42,65,40,86,43,98,51,93,52,84,48,64,45,46,47,37,52,34,57,40,66"/>
+<area shape="rect" id="Node000002" href="$funkcijos_8cpp.html#aafc346f95969e52dfa7ce0ee64e12f8d" title=" " alt="" coords="172,29,308,55"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="124,64,164,58,159,60,125,69"/>
+<area shape="rect" id="Node000004" href="$funkcijos_8cpp.html#ad530c1a15518d5a522e1c2bebbd7f7e0" title=" " alt="" coords="179,103,300,128"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="124,89,167,100,161,100,124,94"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="210,28,204,21,208,11,220,5,240,3,261,5,274,14,268,14,259,10,240,8,222,10,212,15,210,20,215,30"/>
+<area shape="rect" id="Node000003" href="$class_zmogus.html#af6fa0216be160cd70589a193709a0b36" title="Grąžina žmogaus pavardę." alt="" coords="356,29,498,55"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="308,40,343,42,338,43,309,45"/>
+<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="210,101,204,94,208,84,220,78,240,76,261,79,274,88,268,87,259,84,240,81,222,83,212,88,210,93,215,103"/>
+<area shape="rect" id="Node000005" href="$class_zmogus.html#acf4a7481cb123bbb30cb82dd50102ebd" title="Grąžina žmogaus vardą." alt="" coords="360,103,494,128"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="301,113,347,115,342,116,301,118"/>
+</map>

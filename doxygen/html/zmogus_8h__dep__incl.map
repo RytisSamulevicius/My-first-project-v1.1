@@ -1,0 +1,16 @@
+<map id="zmogus.h" name="zmogus.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="183,5,262,31"/>
+<area shape="rect" id="Node000002" href="$studentas_8h.html" title=" " alt="" coords="120,79,210,105"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="205,41,177,80,173,77,202,45"/>
+<area shape="rect" id="Node000007" href="$zmogus_8cpp.html" title=" " alt="" coords="234,79,326,105"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="242,40,273,79,267,78,241,46"/>
+<area shape="rect" id="Node000003" href="$funkcijos_8h.html" title=" " alt="" coords="43,153,127,178"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="139,117,100,154,97,150,142,113"/>
+<area shape="rect" id="Node000005" href="$main_8cpp.html" title=" " alt="" coords="128,226,202,252"/>
+<area shape="poly" id="edge5_Node000002_Node000005" title=" " alt="" coords="167,119,168,227,163,225,163,122"/>
+<area shape="rect" id="Node000006" href="$studentas_8cpp.html" title=" " alt="" coords="203,153,306,178"/>
+<area shape="poly" id="edge6_Node000002_Node000006" title=" " alt="" coords="193,112,242,152,237,153,191,117"/>
+<area shape="rect" id="Node000004" href="$funkcijos_8cpp.html" title=" " alt="" coords="5,226,104,252"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="77,191,62,227,57,224,72,194"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="111,186,154,226,149,226,109,191"/>
+</map>

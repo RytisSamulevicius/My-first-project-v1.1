@@ -1,0 +1,28 @@
+<map id="funkcijos.h" name="funkcijos.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="329,5,414,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,79,71,105"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="328,30,86,81,85,76,329,25"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="94,79,166,105"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="329,34,181,78,179,73,332,30"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="189,79,258,105"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="344,33,264,74,261,69,348,30"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="281,79,334,105"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="363,30,330,69,326,65,359,33"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="534,226,587,252"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="375,29,393,98,411,140,437,177,456,193,477,206,522,227,517,226,474,211,453,197,433,180,407,142,388,100,372,34"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="447,153,504,178"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="381,29,461,140,455,140,379,34"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="459,79,497,105"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="390,29,450,70,444,70,389,34"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="521,79,587,105"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="403,29,512,73,506,73,402,34"/>
+<area shape="rect" id="Node000010" href="$studentas_8h.html" title=" " alt="" coords="611,79,700,105"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="414,27,598,75,593,76,414,33"/>
+<area shape="poly" id="edge12_Node000010_Node000006" title=" " alt="" coords="639,104,612,127,588,154,575,183,566,213,563,209,570,181,584,151,608,123,634,106"/>
+<area shape="poly" id="edge13_Node000010_Node000007" title=" " alt="" coords="627,105,519,150,518,145,622,106"/>
+<area shape="rect" id="Node000011" href="$zmogus_8h.html" title=" " alt="" coords="598,153,676,178"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="654,103,646,139,642,136,650,107"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="700,153,760,178"/>
+<area shape="poly" id="edge14_Node000010_Node000012" title=" " alt="" coords="669,103,709,143,704,141,667,108"/>
+<area shape="poly" id="edge11_Node000011_Node000006" title=" " alt="" coords="626,178,586,218,583,213,621,180"/>
+</map>

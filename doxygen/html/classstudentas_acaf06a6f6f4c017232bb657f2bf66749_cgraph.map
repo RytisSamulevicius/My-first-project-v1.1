@@ -1,0 +1,7 @@
+<map id="studentas::nuskaityti" name="studentas::nuskaityti">
+<area shape="rect" id="Node000001" title="Nuskaito studento duomenis iš srauto." alt="" coords="5,31,148,56"/>
+<area shape="rect" id="Node000002" href="$class_zmogus.html#ae4c3b02e68af5ed87c68101ba699539c" title="Nustato žmogaus pavardę." alt="" coords="196,5,338,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="148,31,183,29,178,30,149,37"/>
+<area shape="rect" id="Node000003" href="$class_zmogus.html#a6024e8fb5c3a9fbd48ca522f976f8465" title="Nustato žmogaus vardą." alt="" coords="200,55,334,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="148,50,187,57,181,57,148,55"/>
+</map>
