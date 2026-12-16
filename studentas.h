@@ -111,10 +111,10 @@ public:
     /**
      * @brief Išveda studento duomenis į išvesties srautą.
      * @param isvestis Išvesties srautas.
-     * @param s Studentas, kurio duomenys išvedami.
+     * @param A Studentas, kurio duomenys išvedami.
      * @return Išvesties srauto nuoroda.
      */
-    friend std::ostream& operator<<(std::ostream& isvestis, const studentas& s);
+    friend std::ostream& operator<<(std::ostream& isvestis, const studentas& A);
 };
 
 #endif // STUDENTAS_H
