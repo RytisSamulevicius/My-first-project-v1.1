@@ -71,8 +71,9 @@ Testing/
 # macOS
 .DS_Store
 
-# VS Code
+# IDE
 .vscode/
+.idea/
 
 # Programos vykdymo metu sukurti failai
 programa
