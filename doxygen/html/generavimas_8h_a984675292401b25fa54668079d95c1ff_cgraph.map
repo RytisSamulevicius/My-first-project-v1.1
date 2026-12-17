@@ -1,8 +1,0 @@
-<map id="generuotiFaila" name="generuotiFaila">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,29,108,55"/>
-<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="27,29,22,21,25,11,37,5,57,3,77,5,89,14,84,14,75,10,56,8,39,10,29,15,27,20,32,29"/>
-<area shape="rect" id="Node000002" href="$generavimas_8cpp.html#a832f394fe5a20d4651ca85530d6b54d3" title=" " alt="" coords="156,29,298,55"/>
-<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="108,48,143,51,138,51,108,53"/>
-<area shape="poly" id="edge3_Node000002_Node000001" title=" " alt="" coords="153,34,123,36,123,31,158,33"/>
-<area shape="poly" id="edge4_Node000002_Node000002" title=" " alt="" coords="198,28,192,21,196,11,208,5,227,3,248,5,260,15,254,14,246,10,227,8,209,10,200,15,198,20,203,30"/>
-</map>
