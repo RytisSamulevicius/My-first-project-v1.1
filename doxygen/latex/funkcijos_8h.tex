@@ -1,0 +1,148 @@
+\doxysection{funkcijos.\+h File Reference}
+\hypertarget{funkcijos_8h}{}\label{funkcijos_8h}\index{funkcijos.h@{funkcijos.h}}
+{\ttfamily \+\#include $<$fstream$>$}\newline
+{\ttfamily \+\#include $<$iostream$>$}\newline
+{\ttfamily \+\#include $<$sstream$>$}\newline
+{\ttfamily \+\#include $<$utility$>$}\newline
+{\ttfamily \+\#include $<$string$>$}\newline
+{\ttfamily \+\#include $<$vector$>$}\newline
+{\ttfamily \+\#include $<$list$>$}\newline
+{\ttfamily \+\#include $<$iomanip$>$}\newline
+{\ttfamily \+\#include "{}studentas.\+h"{}}\newline
+Include dependency graph for funkcijos.\+h:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{funkcijos_8h__incl}
+\end{center}
+\end{figure}
+This graph shows which files directly or indirectly include this file:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=228pt]{funkcijos_8h__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+std::\+string \doxymbox{\hyperlink{funkcijos_8h_a977a951278f89975ad302b7d21508960}{pasirinkti\+Faila}} ()
+\item 
+void \doxymbox{\hyperlink{funkcijos_8h_a9ff652d8c6edc90911fcd184dd566e69}{printas}} (std::\+ostream \&isvestis, const \doxymbox{\hyperlink{classstudentas}{studentas}} \&A, int pasirinkimas, int w\+\_\+vardas, int w\+\_\+pavarde)
+\item 
+bool \doxymbox{\hyperlink{funkcijos_8h_ad530c1a15518d5a522e1c2bebbd7f7e0}{lyginti\+Pagal\+Varda}} (const \doxymbox{\hyperlink{classstudentas}{studentas}} \&a, const \doxymbox{\hyperlink{classstudentas}{studentas}} \&b)
+\item 
+bool \doxymbox{\hyperlink{funkcijos_8h_aafc346f95969e52dfa7ce0ee64e12f8d}{lyginti\+Pagal\+Pavarde}} (const \doxymbox{\hyperlink{classstudentas}{studentas}} \&a, const \doxymbox{\hyperlink{classstudentas}{studentas}} \&b)
+\item 
+bool \doxymbox{\hyperlink{funkcijos_8h_a7298c37e124eb8057598dcb5cc23a282}{lyginti\+Pagal\+Galutini\+Bala}} (const \doxymbox{\hyperlink{classstudentas}{studentas}} \&a, const \doxymbox{\hyperlink{classstudentas}{studentas}} \&b, int pasirinkimas)
+\item 
+void \doxymbox{\hyperlink{funkcijos_8h_a5c00d9bc91d82923f159ba40f6d246bc}{rikiuoti\+Studentus}} (std::\+vector$<$ \doxymbox{\hyperlink{classstudentas}{studentas}} $>$ \&grupe, int rusiavimas, int pasirinkimas)
+\item 
+void \doxymbox{\hyperlink{funkcijos_8h_ae9245f39fc1c81ac1b1de08b29bc199d}{rikiuoti\+Studentus}} (std::\+list$<$ \doxymbox{\hyperlink{classstudentas}{studentas}} $>$ \&grupe, int rusiavimas, int pasirinkimas)
+\item 
+void \doxymbox{\hyperlink{funkcijos_8h_a4ccbaa913c14ef12a9d6d012e9b1b8a9}{skirstyti\+Studentus2}} (std::\+vector$<$ \doxymbox{\hyperlink{classstudentas}{studentas}} $>$ \&grupe, std::\+vector$<$ \doxymbox{\hyperlink{classstudentas}{studentas}} $>$ \&vargsiukai, int pasirinkimas)
+\item 
+void \doxymbox{\hyperlink{funkcijos_8h_af34e64cd21667deeb525725ae9825963}{skirstyti\+Studentus2}} (std::\+list$<$ \doxymbox{\hyperlink{classstudentas}{studentas}} $>$ \&grupe, std::\+list$<$ \doxymbox{\hyperlink{classstudentas}{studentas}} $>$ \&vargsiukai, int pasirinkimas)
+\item 
+void \doxymbox{\hyperlink{funkcijos_8h_a44c545228e15a9ecd04c0812a802683e}{skirstyti\+Studentus3}} (std::\+vector$<$ \doxymbox{\hyperlink{classstudentas}{studentas}} $>$ \&grupe, std::\+vector$<$ \doxymbox{\hyperlink{classstudentas}{studentas}} $>$ \&vargsiukai, int pasirinkimas)
+\item 
+void \doxymbox{\hyperlink{funkcijos_8h_a3745336c2fe80e14fc3498aa8e620d4e}{skirstyti\+Studentus3}} (std::\+list$<$ \doxymbox{\hyperlink{classstudentas}{studentas}} $>$ \&grupe, std::\+list$<$ \doxymbox{\hyperlink{classstudentas}{studentas}} $>$ \&vargsiukai, int pasirinkimas)
+\item 
+{\footnotesize template$<$typename T$>$ }\\bool \doxymbox{\hyperlink{funkcijos_8h_ac8b7baed16fa1acf79d2b9f39b48d7f7}{Nuskaityti\+Faila}} (const std::\+string \&failo\+\_\+pavadinimas, T \&grupe)
+\item 
+{\footnotesize template$<$typename T$>$ }\\void \doxymbox{\hyperlink{funkcijos_8h_a8b8f17896c1a6ade4a65d6f777d607d1}{Irasyti\+IFaila}} (const string \&failo\+\_\+pavadinimas, const T \&studentai, int pasirinkimas)
+\item 
+{\footnotesize template$<$typename T$>$ }\\void \doxymbox{\hyperlink{funkcijos_8h_ac6a0dd9a1658c8888b09028fe9e01234}{skirstyti\+Studentus}} (const T \&grupe, T \&vargsiukai, T \&kietiakai, int pasirinkimas)
+\end{DoxyCompactItemize}
+
+
+\label{funkcijos_8h_doc-func-members}
+\Hypertarget{funkcijos_8h_doc-func-members}
+\doxysubsection{Function Documentation}
+\Hypertarget{funkcijos_8h_a8b8f17896c1a6ade4a65d6f777d607d1}\index{funkcijos.h@{funkcijos.h}!IrasytiIFaila@{IrasytiIFaila}}
+\index{IrasytiIFaila@{IrasytiIFaila}!funkcijos.h@{funkcijos.h}}
+\doxysubsubsection{\texorpdfstring{IrasytiIFaila()}{IrasytiIFaila()}}
+{\footnotesize\ttfamily \label{funkcijos_8h_a8b8f17896c1a6ade4a65d6f777d607d1} 
+template$<$typename T$>$ \\
+void Irasyti\+IFaila (\begin{DoxyParamCaption}\item[{const string \&}]{failo\+\_\+pavadinimas}{, }\item[{const T \&}]{studentai}{, }\item[{int}]{pasirinkimas}{}\end{DoxyParamCaption})}
+
+\Hypertarget{funkcijos_8h_a7298c37e124eb8057598dcb5cc23a282}\index{funkcijos.h@{funkcijos.h}!lygintiPagalGalutiniBala@{lygintiPagalGalutiniBala}}
+\index{lygintiPagalGalutiniBala@{lygintiPagalGalutiniBala}!funkcijos.h@{funkcijos.h}}
+\doxysubsubsection{\texorpdfstring{lygintiPagalGalutiniBala()}{lygintiPagalGalutiniBala()}}
+{\footnotesize\ttfamily \label{funkcijos_8h_a7298c37e124eb8057598dcb5cc23a282} 
+bool lyginti\+Pagal\+Galutini\+Bala (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{classstudentas}{studentas}} \&}]{a}{, }\item[{const \doxymbox{\hyperlink{classstudentas}{studentas}} \&}]{b}{, }\item[{int}]{pasirinkimas}{}\end{DoxyParamCaption})}
+
+\Hypertarget{funkcijos_8h_aafc346f95969e52dfa7ce0ee64e12f8d}\index{funkcijos.h@{funkcijos.h}!lygintiPagalPavarde@{lygintiPagalPavarde}}
+\index{lygintiPagalPavarde@{lygintiPagalPavarde}!funkcijos.h@{funkcijos.h}}
+\doxysubsubsection{\texorpdfstring{lygintiPagalPavarde()}{lygintiPagalPavarde()}}
+{\footnotesize\ttfamily \label{funkcijos_8h_aafc346f95969e52dfa7ce0ee64e12f8d} 
+bool lyginti\+Pagal\+Pavarde (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{classstudentas}{studentas}} \&}]{a}{, }\item[{const \doxymbox{\hyperlink{classstudentas}{studentas}} \&}]{b}{}\end{DoxyParamCaption})}
+
+\Hypertarget{funkcijos_8h_ad530c1a15518d5a522e1c2bebbd7f7e0}\index{funkcijos.h@{funkcijos.h}!lygintiPagalVarda@{lygintiPagalVarda}}
+\index{lygintiPagalVarda@{lygintiPagalVarda}!funkcijos.h@{funkcijos.h}}
+\doxysubsubsection{\texorpdfstring{lygintiPagalVarda()}{lygintiPagalVarda()}}
+{\footnotesize\ttfamily \label{funkcijos_8h_ad530c1a15518d5a522e1c2bebbd7f7e0} 
+bool lyginti\+Pagal\+Varda (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{classstudentas}{studentas}} \&}]{a}{, }\item[{const \doxymbox{\hyperlink{classstudentas}{studentas}} \&}]{b}{}\end{DoxyParamCaption})}
+
+\Hypertarget{funkcijos_8h_ac8b7baed16fa1acf79d2b9f39b48d7f7}\index{funkcijos.h@{funkcijos.h}!NuskaitytiFaila@{NuskaitytiFaila}}
+\index{NuskaitytiFaila@{NuskaitytiFaila}!funkcijos.h@{funkcijos.h}}
+\doxysubsubsection{\texorpdfstring{NuskaitytiFaila()}{NuskaitytiFaila()}}
+{\footnotesize\ttfamily \label{funkcijos_8h_ac8b7baed16fa1acf79d2b9f39b48d7f7} 
+template$<$typename T$>$ \\
+bool Nuskaityti\+Faila (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{failo\+\_\+pavadinimas}{, }\item[{T \&}]{grupe}{}\end{DoxyParamCaption})}
+
+\Hypertarget{funkcijos_8h_a977a951278f89975ad302b7d21508960}\index{funkcijos.h@{funkcijos.h}!pasirinktiFaila@{pasirinktiFaila}}
+\index{pasirinktiFaila@{pasirinktiFaila}!funkcijos.h@{funkcijos.h}}
+\doxysubsubsection{\texorpdfstring{pasirinktiFaila()}{pasirinktiFaila()}}
+{\footnotesize\ttfamily \label{funkcijos_8h_a977a951278f89975ad302b7d21508960} 
+std::\+string pasirinkti\+Faila (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+\Hypertarget{funkcijos_8h_a9ff652d8c6edc90911fcd184dd566e69}\index{funkcijos.h@{funkcijos.h}!printas@{printas}}
+\index{printas@{printas}!funkcijos.h@{funkcijos.h}}
+\doxysubsubsection{\texorpdfstring{printas()}{printas()}}
+{\footnotesize\ttfamily \label{funkcijos_8h_a9ff652d8c6edc90911fcd184dd566e69} 
+void printas (\begin{DoxyParamCaption}\item[{std::\+ostream \&}]{isvestis}{, }\item[{const \doxymbox{\hyperlink{classstudentas}{studentas}} \&}]{A}{, }\item[{int}]{pasirinkimas}{, }\item[{int}]{w\+\_\+vardas}{, }\item[{int}]{w\+\_\+pavarde}{}\end{DoxyParamCaption})}
+
+\Hypertarget{funkcijos_8h_ae9245f39fc1c81ac1b1de08b29bc199d}\index{funkcijos.h@{funkcijos.h}!rikiuotiStudentus@{rikiuotiStudentus}}
+\index{rikiuotiStudentus@{rikiuotiStudentus}!funkcijos.h@{funkcijos.h}}
+\doxysubsubsection{\texorpdfstring{rikiuotiStudentus()}{rikiuotiStudentus()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{funkcijos_8h_ae9245f39fc1c81ac1b1de08b29bc199d} 
+void rikiuoti\+Studentus (\begin{DoxyParamCaption}\item[{std::\+list$<$ \doxymbox{\hyperlink{classstudentas}{studentas}} $>$ \&}]{grupe}{, }\item[{int}]{rusiavimas}{, }\item[{int}]{pasirinkimas}{}\end{DoxyParamCaption})}
+
+\Hypertarget{funkcijos_8h_a5c00d9bc91d82923f159ba40f6d246bc}\index{funkcijos.h@{funkcijos.h}!rikiuotiStudentus@{rikiuotiStudentus}}
+\index{rikiuotiStudentus@{rikiuotiStudentus}!funkcijos.h@{funkcijos.h}}
+\doxysubsubsection{\texorpdfstring{rikiuotiStudentus()}{rikiuotiStudentus()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{funkcijos_8h_a5c00d9bc91d82923f159ba40f6d246bc} 
+void rikiuoti\+Studentus (\begin{DoxyParamCaption}\item[{std::\+vector$<$ \doxymbox{\hyperlink{classstudentas}{studentas}} $>$ \&}]{grupe}{, }\item[{int}]{rusiavimas}{, }\item[{int}]{pasirinkimas}{}\end{DoxyParamCaption})}
+
+\Hypertarget{funkcijos_8h_ac6a0dd9a1658c8888b09028fe9e01234}\index{funkcijos.h@{funkcijos.h}!skirstytiStudentus@{skirstytiStudentus}}
+\index{skirstytiStudentus@{skirstytiStudentus}!funkcijos.h@{funkcijos.h}}
+\doxysubsubsection{\texorpdfstring{skirstytiStudentus()}{skirstytiStudentus()}}
+{\footnotesize\ttfamily \label{funkcijos_8h_ac6a0dd9a1658c8888b09028fe9e01234} 
+template$<$typename T$>$ \\
+void skirstyti\+Studentus (\begin{DoxyParamCaption}\item[{const T \&}]{grupe}{, }\item[{T \&}]{vargsiukai}{, }\item[{T \&}]{kietiakai}{, }\item[{int}]{pasirinkimas}{}\end{DoxyParamCaption})}
+
+\Hypertarget{funkcijos_8h_af34e64cd21667deeb525725ae9825963}\index{funkcijos.h@{funkcijos.h}!skirstytiStudentus2@{skirstytiStudentus2}}
+\index{skirstytiStudentus2@{skirstytiStudentus2}!funkcijos.h@{funkcijos.h}}
+\doxysubsubsection{\texorpdfstring{skirstytiStudentus2()}{skirstytiStudentus2()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{funkcijos_8h_af34e64cd21667deeb525725ae9825963} 
+void skirstyti\+Studentus2 (\begin{DoxyParamCaption}\item[{std::\+list$<$ \doxymbox{\hyperlink{classstudentas}{studentas}} $>$ \&}]{grupe}{, }\item[{std::\+list$<$ \doxymbox{\hyperlink{classstudentas}{studentas}} $>$ \&}]{vargsiukai}{, }\item[{int}]{pasirinkimas}{}\end{DoxyParamCaption})}
+
+\Hypertarget{funkcijos_8h_a4ccbaa913c14ef12a9d6d012e9b1b8a9}\index{funkcijos.h@{funkcijos.h}!skirstytiStudentus2@{skirstytiStudentus2}}
+\index{skirstytiStudentus2@{skirstytiStudentus2}!funkcijos.h@{funkcijos.h}}
+\doxysubsubsection{\texorpdfstring{skirstytiStudentus2()}{skirstytiStudentus2()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{funkcijos_8h_a4ccbaa913c14ef12a9d6d012e9b1b8a9} 
+void skirstyti\+Studentus2 (\begin{DoxyParamCaption}\item[{std::\+vector$<$ \doxymbox{\hyperlink{classstudentas}{studentas}} $>$ \&}]{grupe}{, }\item[{std::\+vector$<$ \doxymbox{\hyperlink{classstudentas}{studentas}} $>$ \&}]{vargsiukai}{, }\item[{int}]{pasirinkimas}{}\end{DoxyParamCaption})}
+
+\Hypertarget{funkcijos_8h_a3745336c2fe80e14fc3498aa8e620d4e}\index{funkcijos.h@{funkcijos.h}!skirstytiStudentus3@{skirstytiStudentus3}}
+\index{skirstytiStudentus3@{skirstytiStudentus3}!funkcijos.h@{funkcijos.h}}
+\doxysubsubsection{\texorpdfstring{skirstytiStudentus3()}{skirstytiStudentus3()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{funkcijos_8h_a3745336c2fe80e14fc3498aa8e620d4e} 
+void skirstyti\+Studentus3 (\begin{DoxyParamCaption}\item[{std::\+list$<$ \doxymbox{\hyperlink{classstudentas}{studentas}} $>$ \&}]{grupe}{, }\item[{std::\+list$<$ \doxymbox{\hyperlink{classstudentas}{studentas}} $>$ \&}]{vargsiukai}{, }\item[{int}]{pasirinkimas}{}\end{DoxyParamCaption})}
+
+\Hypertarget{funkcijos_8h_a44c545228e15a9ecd04c0812a802683e}\index{funkcijos.h@{funkcijos.h}!skirstytiStudentus3@{skirstytiStudentus3}}
+\index{skirstytiStudentus3@{skirstytiStudentus3}!funkcijos.h@{funkcijos.h}}
+\doxysubsubsection{\texorpdfstring{skirstytiStudentus3()}{skirstytiStudentus3()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{funkcijos_8h_a44c545228e15a9ecd04c0812a802683e} 
+void skirstyti\+Studentus3 (\begin{DoxyParamCaption}\item[{std::\+vector$<$ \doxymbox{\hyperlink{classstudentas}{studentas}} $>$ \&}]{grupe}{, }\item[{std::\+vector$<$ \doxymbox{\hyperlink{classstudentas}{studentas}} $>$ \&}]{vargsiukai}{, }\item[{int}]{pasirinkimas}{}\end{DoxyParamCaption})}
+

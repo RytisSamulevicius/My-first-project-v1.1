@@ -1,0 +1,210 @@
+\doxysection{Zmogus Class Reference}
+\hypertarget{class_zmogus}{}\label{class_zmogus}\index{Zmogus@{Zmogus}}
+
+
+Abstrakti bazinė žmogaus klasė.  
+
+
+
+
+{\ttfamily \+\#include $<$zmogus.\+h$>$}
+
+
+
+Inheritance diagram for Zmogus:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=139pt]{class_zmogus__inherit__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{class_zmogus_ae6bfb71e4c8fddf15f3a19b4bcd6fd26}{Zmogus}} (const std::\+string \&vardas, const std::\+string \&pavarde)
+\begin{DoxyCompactList}\small\item\em Bazinės klasės konstruktorius. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_zmogus}{Zmogus}} \& \doxymbox{\hyperlink{class_zmogus_a8bc6d11547d75c71a38567f750f02612}{operator=}} (const \doxymbox{\hyperlink{class_zmogus}{Zmogus}} \&other)
+\begin{DoxyCompactList}\small\item\em Kopijuoja bazinės klasės duomenis. \end{DoxyCompactList}\item 
+virtual \doxymbox{\hyperlink{class_zmogus_a111f690f499186555a4f318cb1868f32}{\texorpdfstring{$\sim$}{\string~}\+Zmogus}} ()
+\begin{DoxyCompactList}\small\item\em Virtualus destruktorius. \end{DoxyCompactList}\item 
+const std::\+string \& \doxymbox{\hyperlink{class_zmogus_acf4a7481cb123bbb30cb82dd50102ebd}{get\+Vardas}} () const
+\begin{DoxyCompactList}\small\item\em Grąžina žmogaus vardą. \end{DoxyCompactList}\item 
+const std::\+string \& \doxymbox{\hyperlink{class_zmogus_af6fa0216be160cd70589a193709a0b36}{get\+Pavarde}} () const
+\begin{DoxyCompactList}\small\item\em Grąžina žmogaus pavardę. \end{DoxyCompactList}\item 
+virtual void \doxymbox{\hyperlink{class_zmogus_a5526e6fefc56ccc370a9766e62e0232d}{informacija}} () const =0
+\begin{DoxyCompactList}\small\item\em Abstraktus informacijos pateikimo metodas. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \doxymbox{\hyperlink{class_zmogus_a6024e8fb5c3a9fbd48ca522f976f8465}{set\+Vardas}} (const std::\+string \&vardas)
+\begin{DoxyCompactList}\small\item\em Nustato žmogaus vardą. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_zmogus_ae4c3b02e68af5ed87c68101ba699539c}{set\+Pavarde}} (const std::\+string \&pavarde)
+\begin{DoxyCompactList}\small\item\em Nustato žmogaus pavardę. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+std::\+string \doxymbox{\hyperlink{class_zmogus_a80e72cd553492344884a264a72ce33d2}{vardas\_}}
+\begin{DoxyCompactList}\small\item\em Žmogaus vardas. \end{DoxyCompactList}\item 
+std::\+string \doxymbox{\hyperlink{class_zmogus_a85cd6103a5f887059263d15413a3f081}{pavarde\_}}
+\begin{DoxyCompactList}\small\item\em Žmogaus pavardė. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Abstrakti bazinė žmogaus klasė. 
+
+Saugo žmogaus vardą ir pavardę. Klasė yra abstrakti, nes turi grynai virtualų metodą \doxylink{class_zmogus_a5526e6fefc56ccc370a9766e62e0232d}{informacija()}. Iš šios klasės tiesiogiai objektų sukurti negalima. 
+
+\label{class_zmogus_doc-constructors}
+\Hypertarget{class_zmogus_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_zmogus_ae6bfb71e4c8fddf15f3a19b4bcd6fd26}\index{Zmogus@{Zmogus}!Zmogus@{Zmogus}}
+\index{Zmogus@{Zmogus}!Zmogus@{Zmogus}}
+\doxysubsubsection{\texorpdfstring{Zmogus()}{Zmogus()}}
+{\footnotesize\ttfamily \label{class_zmogus_ae6bfb71e4c8fddf15f3a19b4bcd6fd26} 
+Zmogus::\+\+Zmogus (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{vardas}{, }\item[{const std::\+string \&}]{pavarde}{}\end{DoxyParamCaption})}
+
+
+
+Bazinės klasės konstruktorius. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em vardas} & Žmogaus vardas. \\
+\hline
+{\em pavarde} & Žmogaus pavardė. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_zmogus_a111f690f499186555a4f318cb1868f32}\index{Zmogus@{Zmogus}!````~Zmogus@{\texorpdfstring{$\sim$}{\string~}Zmogus}}
+\index{````~Zmogus@{\texorpdfstring{$\sim$}{\string~}Zmogus}!Zmogus@{Zmogus}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Zmogus()}{\string~Zmogus()}}
+{\footnotesize\ttfamily \label{class_zmogus_a111f690f499186555a4f318cb1868f32} 
+Zmogus::\+\texorpdfstring{$\sim$}{\string~}\+Zmogus (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+Virtualus destruktorius. 
+
+Užtikrina tinkamą išvestinės klasės sunaikinimą per bazinės klasės rodyklę. 
+
+\label{class_zmogus_doc-func-members}
+\Hypertarget{class_zmogus_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_zmogus_af6fa0216be160cd70589a193709a0b36}\index{Zmogus@{Zmogus}!getPavarde@{getPavarde}}
+\index{getPavarde@{getPavarde}!Zmogus@{Zmogus}}
+\doxysubsubsection{\texorpdfstring{getPavarde()}{getPavarde()}}
+{\footnotesize\ttfamily \label{class_zmogus_af6fa0216be160cd70589a193709a0b36} 
+const std::\+string \& Zmogus::\+get\+Pavarde (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Grąžina žmogaus pavardę. 
+
+\begin{DoxyReturn}{Returns}
+Pavardės nuoroda. 
+\end{DoxyReturn}
+\Hypertarget{class_zmogus_acf4a7481cb123bbb30cb82dd50102ebd}\index{Zmogus@{Zmogus}!getVardas@{getVardas}}
+\index{getVardas@{getVardas}!Zmogus@{Zmogus}}
+\doxysubsubsection{\texorpdfstring{getVardas()}{getVardas()}}
+{\footnotesize\ttfamily \label{class_zmogus_acf4a7481cb123bbb30cb82dd50102ebd} 
+const std::\+string \& Zmogus::\+get\+Vardas (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Grąžina žmogaus vardą. 
+
+\begin{DoxyReturn}{Returns}
+Vardo nuoroda. 
+\end{DoxyReturn}
+\Hypertarget{class_zmogus_a5526e6fefc56ccc370a9766e62e0232d}\index{Zmogus@{Zmogus}!informacija@{informacija}}
+\index{informacija@{informacija}!Zmogus@{Zmogus}}
+\doxysubsubsection{\texorpdfstring{informacija()}{informacija()}}
+{\footnotesize\ttfamily \label{class_zmogus_a5526e6fefc56ccc370a9766e62e0232d} 
+virtual void Zmogus::\+informacija (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Abstraktus informacijos pateikimo metodas. 
+
+Išvestinė klasė privalo realizuoti šį metodą. 
+
+Implemented in \doxymbox{\hyperlink{classstudentas_ad32a1d92bb78f6f91d07df551d3dc85c}{studentas}}.
+
+\Hypertarget{class_zmogus_a8bc6d11547d75c71a38567f750f02612}\index{Zmogus@{Zmogus}!operator=@{operator=}}
+\index{operator=@{operator=}!Zmogus@{Zmogus}}
+\doxysubsubsection{\texorpdfstring{operator=()}{operator=()}}
+{\footnotesize\ttfamily \label{class_zmogus_a8bc6d11547d75c71a38567f750f02612} 
+\doxymbox{\hyperlink{class_zmogus}{Zmogus}} \& Zmogus::\+operator= (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{class_zmogus}{Zmogus}} \&}]{other}{}\end{DoxyParamCaption})}
+
+
+
+Kopijuoja bazinės klasės duomenis. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em other} & Kitas \doxylink{class_zmogus}{Zmogus} objektas. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Nuoroda į dabartinį objektą. 
+\end{DoxyReturn}
+\Hypertarget{class_zmogus_ae4c3b02e68af5ed87c68101ba699539c}\index{Zmogus@{Zmogus}!setPavarde@{setPavarde}}
+\index{setPavarde@{setPavarde}!Zmogus@{Zmogus}}
+\doxysubsubsection{\texorpdfstring{setPavarde()}{setPavarde()}}
+{\footnotesize\ttfamily \label{class_zmogus_ae4c3b02e68af5ed87c68101ba699539c} 
+void Zmogus::\+set\+Pavarde (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{pavarde}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}}
+
+
+
+Nustato žmogaus pavardę. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em pavarde} & Nauja pavardė. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_zmogus_a6024e8fb5c3a9fbd48ca522f976f8465}\index{Zmogus@{Zmogus}!setVardas@{setVardas}}
+\index{setVardas@{setVardas}!Zmogus@{Zmogus}}
+\doxysubsubsection{\texorpdfstring{setVardas()}{setVardas()}}
+{\footnotesize\ttfamily \label{class_zmogus_a6024e8fb5c3a9fbd48ca522f976f8465} 
+void Zmogus::\+set\+Vardas (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{vardas}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}}
+
+
+
+Nustato žmogaus vardą. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em vardas} & Naujas vardas. \\
+\hline
+\end{DoxyParams}
+
+
+\label{class_zmogus_doc-variable-members}
+\Hypertarget{class_zmogus_doc-variable-members}
+\doxysubsection{Member Data Documentation}
+\Hypertarget{class_zmogus_a85cd6103a5f887059263d15413a3f081}\index{Zmogus@{Zmogus}!pavarde\_@{pavarde\_}}
+\index{pavarde\_@{pavarde\_}!Zmogus@{Zmogus}}
+\doxysubsubsection{\texorpdfstring{pavarde\_}{pavarde\_}}
+{\footnotesize\ttfamily \label{class_zmogus_a85cd6103a5f887059263d15413a3f081} 
+std::\+string Zmogus::\+pavarde\_\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Žmogaus pavardė. 
+
+\Hypertarget{class_zmogus_a80e72cd553492344884a264a72ce33d2}\index{Zmogus@{Zmogus}!vardas\_@{vardas\_}}
+\index{vardas\_@{vardas\_}!Zmogus@{Zmogus}}
+\doxysubsubsection{\texorpdfstring{vardas\_}{vardas\_}}
+{\footnotesize\ttfamily \label{class_zmogus_a80e72cd553492344884a264a72ce33d2} 
+std::\+string Zmogus::\+vardas\_\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Žmogaus vardas. 
+
+
+
+The documentation for this class was generated from the following files:\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{zmogus_8h}{zmogus.\+h}}\item 
+\doxymbox{\hyperlink{zmogus_8cpp}{zmogus.\+cpp}}\end{DoxyCompactItemize}

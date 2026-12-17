@@ -1,4 +1,4 @@
-<map id="Grafo Legenda" name="Grafo Legenda">
+<map id="Graph Legend" name="Graph Legend">
 <area shape="rect" id="Node000009" title=" " alt="" coords="321,183,393,208"/>
 <area shape="rect" id="Node000010" title=" " alt="" coords="5,94,93,120"/>
 <area shape="poly" id="edge1" title=" " alt="" coords="107,122,322,182,319,186,106,127"/>

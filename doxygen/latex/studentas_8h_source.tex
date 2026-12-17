@@ -1,0 +1,53 @@
+\doxysection{studentas.\+h}
+\hypertarget{studentas_8h_source}{}\label{studentas_8h_source}\doxymbox{\hyperlink{studentas_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#ifndef\ STUDENTAS\_H}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#define\ STUDENTAS\_H}}
+\DoxyCodeLine{00004\ }
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{zmogus_8h}{zmogus.h}}"{}}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ <iosfwd>}}
+\DoxyCodeLine{00009\ }
+\DoxyCodeLine{00020\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{classstudentas_a40a99ea5d527a3d443123f4785550787}{studentas}}\ :\ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{class_zmogus_ae6bfb71e4c8fddf15f3a19b4bcd6fd26}{Zmogus}}\ \{}
+\DoxyCodeLine{00021\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00022\ \ \ \ \ std::vector<int>\ \doxymbox{\hyperlink{classstudentas_ae9f6f1393328d28dbcf12eca8301619a}{paz\_}};\ }
+\DoxyCodeLine{00023\ \ \ \ \ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{classstudentas_a7691e1dac0ea5a529307fbabaa6f338a}{exam\_}};\ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00024\ \ \ \ \ \textcolor{keywordtype}{double}\ \doxymbox{\hyperlink{classstudentas_a0e9b5f4acb7325bc727bd3e82c73f517}{vid\_rez\_}};\ \ \ \ \ \ \ }
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keywordtype}{double}\ \doxymbox{\hyperlink{classstudentas_a24a9c01f8d650faffb59bfc9bd9db601}{med\_rez\_}};\ \ \ \ \ \ \ }
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00027\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00028\ }
+\DoxyCodeLine{00032\ \ \ \ \ \doxymbox{\hyperlink{classstudentas_a40a99ea5d527a3d443123f4785550787}{studentas}}();}
+\DoxyCodeLine{00033\ }
+\DoxyCodeLine{00038\ \ \ \ \ \doxymbox{\hyperlink{classstudentas_a40a99ea5d527a3d443123f4785550787}{studentas}}(std::istream\&\ s);}
+\DoxyCodeLine{00039\ }
+\DoxyCodeLine{00044\ \ \ \ \ \doxymbox{\hyperlink{classstudentas_a40a99ea5d527a3d443123f4785550787}{studentas}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{classstudentas_a40a99ea5d527a3d443123f4785550787}{studentas}}\&\ other);}
+\DoxyCodeLine{00045\ }
+\DoxyCodeLine{00051\ \ \ \ \ \doxymbox{\hyperlink{classstudentas_a40a99ea5d527a3d443123f4785550787}{studentas}}\&\ \doxymbox{\hyperlink{classstudentas_a1e06d5df5c12d5abcc50c71d5fc74dc2}{operator=}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{classstudentas_a40a99ea5d527a3d443123f4785550787}{studentas}}\&\ other);}
+\DoxyCodeLine{00052\ }
+\DoxyCodeLine{00056\ \ \ \ \ \doxymbox{\hyperlink{classstudentas_a40a99ea5d527a3d443123f4785550787}{\string~studentas}}();}
+\DoxyCodeLine{00057\ }
+\DoxyCodeLine{00062\ \ \ \ \ \textcolor{keyword}{const}\ std::vector<int>\&\ \doxymbox{\hyperlink{classstudentas_a0637d4d3a139ce43dc407e903c5e5bc2}{getPaz}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00063\ }
+\DoxyCodeLine{00068\ \ \ \ \ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{classstudentas_adcc1909b82cb1faf1211d18e35767016}{getExam}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00069\ }
+\DoxyCodeLine{00074\ \ \ \ \ \textcolor{keywordtype}{double}\ \doxymbox{\hyperlink{classstudentas_a611d73ae1d904b049be7c5e16e44c4b6}{getVidRez}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00075\ }
+\DoxyCodeLine{00080\ \ \ \ \ \textcolor{keywordtype}{double}\ \doxymbox{\hyperlink{classstudentas_a8bc16fc573cdc60db5016fef44200d02}{getMedRez}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00081\ }
+\DoxyCodeLine{00087\ \ \ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{classstudentas_acaf06a6f6f4c017232bb657f2bf66749}{nuskaityti}}(std::istream\&\ s);}
+\DoxyCodeLine{00088\ }
+\DoxyCodeLine{00095\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{classstudentas_ac34d89998188f69d928d1626c0929b8f}{skaiciuoti}}();}
+\DoxyCodeLine{00096\ }
+\DoxyCodeLine{00102\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{classstudentas_ad32a1d92bb78f6f91d07df551d3dc85c}{informacija}}()\ \textcolor{keyword}{const\ override};}
+\DoxyCodeLine{00103\ }
+\DoxyCodeLine{00110\ \ \ \ \ \textcolor{keyword}{friend}\ std::istream\&\ \doxymbox{\hyperlink{classstudentas_a4e35fdbcaa912f9dcbb661afbe72f00b}{operator>>}}(std::istream\&\ is,\ \doxymbox{\hyperlink{classstudentas_a40a99ea5d527a3d443123f4785550787}{studentas}}\&\ s);}
+\DoxyCodeLine{00111\ }
+\DoxyCodeLine{00118\ \ \ \ \ \textcolor{keyword}{friend}\ std::ostream\&\ \doxymbox{\hyperlink{classstudentas_ab6e2125154d1bc030a8cc21681e4bef3}{operator<<}}(std::ostream\&\ isvestis,\ \textcolor{keyword}{const}\ \doxymbox{\hyperlink{classstudentas_a40a99ea5d527a3d443123f4785550787}{studentas}}\&\ A);}
+\DoxyCodeLine{00119\ \};}
+\DoxyCodeLine{00120\ }
+\DoxyCodeLine{00121\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ STUDENTAS\_H}}
+
+\end{DoxyCode}

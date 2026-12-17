@@ -1,0 +1,125 @@
+\doxysection{funkcijos.\+h}
+\hypertarget{funkcijos_8h_source}{}\label{funkcijos_8h_source}\doxymbox{\hyperlink{funkcijos_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ FUNKCIJOS\_H}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ FUNKCIJOS\_H}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <fstream>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ <sstream>}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ <utility>}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ <list>}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ <iomanip>}}
+\DoxyCodeLine{00012\ }
+\DoxyCodeLine{00013\ \textcolor{keyword}{using\ }std::string;}
+\DoxyCodeLine{00014\ \textcolor{keyword}{using\ }std::vector;}
+\DoxyCodeLine{00015\ \textcolor{keyword}{using\ }std::cin;}
+\DoxyCodeLine{00016\ \textcolor{keyword}{using\ }std::cout;}
+\DoxyCodeLine{00017\ \textcolor{keyword}{using\ }std::left;}
+\DoxyCodeLine{00018\ \textcolor{keyword}{using\ }std::right;}
+\DoxyCodeLine{00019\ \textcolor{keyword}{using\ }std::setw;}
+\DoxyCodeLine{00020\ \textcolor{keyword}{using\ }std::fixed;}
+\DoxyCodeLine{00021\ \textcolor{keyword}{using\ }std::setprecision;}
+\DoxyCodeLine{00022\ }
+\DoxyCodeLine{00023\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{studentas_8h}{studentas.h}}"{}}}
+\DoxyCodeLine{00024\ }
+\DoxyCodeLine{00025\ std::string\ \doxymbox{\hyperlink{funkcijos_8h_a977a951278f89975ad302b7d21508960}{pasirinktiFaila}}();}
+\DoxyCodeLine{00026\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{funkcijos_8h_a9ff652d8c6edc90911fcd184dd566e69}{printas}}(std::ostream\&\ isvestis,\ \textcolor{keyword}{const}\ \doxymbox{\hyperlink{classstudentas}{studentas}}\&\ A,\ \textcolor{keywordtype}{int}\ pasirinkimas,\ \textcolor{keywordtype}{int}\ w\_vardas,\ \textcolor{keywordtype}{int}\ w\_pavarde);}
+\DoxyCodeLine{00027\ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{funkcijos_8h_ad530c1a15518d5a522e1c2bebbd7f7e0}{lygintiPagalVarda}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{classstudentas}{studentas}}\&\ a,\ \textcolor{keyword}{const}\ \doxymbox{\hyperlink{classstudentas}{studentas}}\&\ b);}
+\DoxyCodeLine{00028\ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{funkcijos_8h_aafc346f95969e52dfa7ce0ee64e12f8d}{lygintiPagalPavarde}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{classstudentas}{studentas}}\&\ a,\ \textcolor{keyword}{const}\ \doxymbox{\hyperlink{classstudentas}{studentas}}\&\ b);}
+\DoxyCodeLine{00029\ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{funkcijos_8h_a7298c37e124eb8057598dcb5cc23a282}{lygintiPagalGalutiniBala}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{classstudentas}{studentas}}\&\ a,\ \textcolor{keyword}{const}\ \doxymbox{\hyperlink{classstudentas}{studentas}}\&\ b,\ \textcolor{keywordtype}{int}\ pasirinkimas);}
+\DoxyCodeLine{00030\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{funkcijos_8h_a5c00d9bc91d82923f159ba40f6d246bc}{rikiuotiStudentus}}(std::vector<studentas>\&grupe,\ \textcolor{keywordtype}{int}\ rusiavimas,\ \textcolor{keywordtype}{int}\ pasirinkimas);}
+\DoxyCodeLine{00031\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{funkcijos_8h_a5c00d9bc91d82923f159ba40f6d246bc}{rikiuotiStudentus}}(std::list<studentas>\&grupe,\ \textcolor{keywordtype}{int}\ rusiavimas,\ \textcolor{keywordtype}{int}\ pasirinkimas);}
+\DoxyCodeLine{00032\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{funkcijos_8h_a4ccbaa913c14ef12a9d6d012e9b1b8a9}{skirstytiStudentus2}}(std::vector<studentas>\&\ grupe,\ std::vector<studentas>\ \&\ vargsiukai,\ \textcolor{keywordtype}{int}\ pasirinkimas);}
+\DoxyCodeLine{00033\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{funkcijos_8h_a4ccbaa913c14ef12a9d6d012e9b1b8a9}{skirstytiStudentus2}}(std::list<studentas>\&\ grupe,\ std::list<studentas>\ \&\ vargsiukai,\ \textcolor{keywordtype}{int}\ pasirinkimas);}
+\DoxyCodeLine{00034\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{funkcijos_8h_a44c545228e15a9ecd04c0812a802683e}{skirstytiStudentus3}}(std::vector<studentas>\&\ grupe,\ std::vector<studentas>\&\ vargsiukai,\ \textcolor{keywordtype}{int}\ pasirinkimas);}
+\DoxyCodeLine{00035\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{funkcijos_8h_a44c545228e15a9ecd04c0812a802683e}{skirstytiStudentus3}}(std::list<studentas>\&\ grupe,\ std::list<studentas>\&\ vargsiukai,\ \textcolor{keywordtype}{int}\ pasirinkimas);}
+\DoxyCodeLine{00036\ }
+\DoxyCodeLine{00037\ \textcolor{keyword}{template}\ <\textcolor{keyword}{typename}\ T>}
+\DoxyCodeLine{00038\ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{funkcijos_8h_ac8b7baed16fa1acf79d2b9f39b48d7f7}{NuskaitytiFaila}}(\textcolor{keyword}{const}\ std::string\ \&\ failo\_pavadinimas,\ T\&\ grupe)}
+\DoxyCodeLine{00039\ \{}
+\DoxyCodeLine{00040\ \ \ \ \ std::ifstream\ failas\ (failo\_pavadinimas);}
+\DoxyCodeLine{00041\ \ \ \ \ \textcolor{keywordflow}{if}\ (!failas.is\_open())\{}
+\DoxyCodeLine{00042\ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Nepavyko\ atidaryti\ failo\ "{}}\ <<\ failo\_pavadinimas\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{00043\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{00044\ \ \ \ \ \}}
+\DoxyCodeLine{00045\ \ \ \ \ std::stringstream\ buferis;}
+\DoxyCodeLine{00046\ \ \ \ \ buferis\ <<\ failas.rdbuf();}
+\DoxyCodeLine{00047\ \ \ \ \ failas.close();}
+\DoxyCodeLine{00048\ }
+\DoxyCodeLine{00049\ \ \ \ \ grupe.clear();}
+\DoxyCodeLine{00050\ \ \ \ \ std::string\ eilute;}
+\DoxyCodeLine{00051\ \ \ \ \ std::getline(buferis,\ eilute);}
+\DoxyCodeLine{00052\ }
+\DoxyCodeLine{00053\ \ \ \ \ \textcolor{keywordflow}{while}(std::getline(buferis,\ eilute))}
+\DoxyCodeLine{00054\ \ \ \ \ \{}
+\DoxyCodeLine{00055\ \ \ \ \ \ \ \ \ std::stringstream\ s(eilute);}
+\DoxyCodeLine{00056\ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{classstudentas}{studentas}}\ S;}
+\DoxyCodeLine{00057\ }
+\DoxyCodeLine{00058\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (!(s\ >>\ S))\ \{}
+\DoxyCodeLine{00059\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{00060\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00061\ \ \ \ \ \ \ \ \ grupe.push\_back(std::move(S));}
+\DoxyCodeLine{00062\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00063\ \ \ \ \ \}}
+\DoxyCodeLine{00064\ \ \ \ \ \textcolor{keywordflow}{return}\ !grupe.empty();}
+\DoxyCodeLine{00065\ }
+\DoxyCodeLine{00066\ \}}
+\DoxyCodeLine{00067\ \textcolor{keyword}{template}\ <\textcolor{keyword}{typename}\ T>}
+\DoxyCodeLine{00068\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{funkcijos_8h_a8b8f17896c1a6ade4a65d6f777d607d1}{IrasytiIFaila}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{string}\ \&\ failo\_pavadinimas,\ \textcolor{keyword}{const}\ T\&\ studentai,\ \textcolor{keywordtype}{int}\ pasirinkimas)}
+\DoxyCodeLine{00069\ \{}
+\DoxyCodeLine{00070\ \ \ \ \ std::ofstream\ failas(failo\_pavadinimas);}
+\DoxyCodeLine{00071\ \ \ \ \ \textcolor{keywordflow}{if}\ (!failas.is\_open())\ \{}
+\DoxyCodeLine{00072\ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}Nepavyko\ sukurti\ failo:\ "{}}\ <<\ failo\_pavadinimas\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{00073\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};\ }
+\DoxyCodeLine{00074\ \ \ \ \ \}}
+\DoxyCodeLine{00075\ }
+\DoxyCodeLine{00076\ \ \ \ \ std::ostringstream\ buferis;}
+\DoxyCodeLine{00077\ \ \ \ \ buferis\ <<left<<setw(20)<<\textcolor{stringliteral}{"{}Vardas"{}}<<setw(20)<<\textcolor{stringliteral}{"{}Pavarde"{}};}
+\DoxyCodeLine{00078\ \ \ \ \ \textcolor{keywordflow}{if}\ (pasirinkimas\ ==\ 1)}
+\DoxyCodeLine{00079\ \ \ \ \ \ \ \ \ buferis\ <<right<<setw(15)<<\textcolor{stringliteral}{"{}Gal.(vid)"{}};}
+\DoxyCodeLine{00080\ \ \ \ \ \textcolor{keywordflow}{else}\ }
+\DoxyCodeLine{00081\ \ \ \ \ \ \ \ \ buferis\ <<right<<setw(15)<<\textcolor{stringliteral}{"{}Gal.(med)"{}};}
+\DoxyCodeLine{00082\ \ \ \ \ buferis\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{00083\ }
+\DoxyCodeLine{00084\ \ \ \ \ buferis\ <<\ std::fixed\ <<\ std::setprecision(2);}
+\DoxyCodeLine{00085\ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keyword}{const}\ \doxymbox{\hyperlink{classstudentas}{studentas}}\&\ s\ :\ studentai)\ }
+\DoxyCodeLine{00086\ \ \ \ \ \{}
+\DoxyCodeLine{00087\ \ \ \ \ \ \ \ \ buferis\ <<left<<setw(20)<<s.getVardas()<<setw(20)<<s.getPavarde();}
+\DoxyCodeLine{00088\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (pasirinkimas\ ==\ 1)}
+\DoxyCodeLine{00089\ \ \ \ \ \ \ \ \ \ \ \ \ buferis\ <<right<<setw(15)<<s.getVidRez();}
+\DoxyCodeLine{00090\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}\ }
+\DoxyCodeLine{00091\ \ \ \ \ \ \ \ \ \ \ \ \ buferis\ <<right<<setw(15)<<s.getMedRez();}
+\DoxyCodeLine{00092\ \ \ \ \ \ \ \ \ buferis\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{00093\ \ \ \ \ \}}
+\DoxyCodeLine{00094\ \ \ \ \ failas\ <<\ buferis.str();}
+\DoxyCodeLine{00095\ \ \ \ \ \textcolor{keywordflow}{if}\ (!failas)\{}
+\DoxyCodeLine{00096\ \ \ \ \ \ \ \ \ cout\ <<\ \textcolor{stringliteral}{"{}Klaida\ irasyme\ i\ faila:\ "{}}\ <<\ failo\_pavadinimas\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{00097\ \ \ \ \ \}}
+\DoxyCodeLine{00098\ \ \ \ \ }
+\DoxyCodeLine{00099\ \}}
+\DoxyCodeLine{00100\ \textcolor{keyword}{template}\ <\textcolor{keyword}{typename}\ T>}
+\DoxyCodeLine{00101\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{funkcijos_8h_ac6a0dd9a1658c8888b09028fe9e01234}{skirstytiStudentus}}\ (\textcolor{keyword}{const}\ T\&\ grupe,\ T\&\ vargsiukai,\ T\&\ kietiakai,\ \textcolor{keywordtype}{int}\ pasirinkimas)}
+\DoxyCodeLine{00102\ \{\ }
+\DoxyCodeLine{00103\ \ \ \ \ vargsiukai.clear();}
+\DoxyCodeLine{00104\ \ \ \ \ kietiakai.clear();}
+\DoxyCodeLine{00105\ }
+\DoxyCodeLine{00106\ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keyword}{const}\ \doxymbox{\hyperlink{classstudentas}{studentas}}\&\ s\ :\ grupe)\ }
+\DoxyCodeLine{00107\ \ \ \ \ \{}
+\DoxyCodeLine{00108\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{double}\ galutinis;}
+\DoxyCodeLine{00109\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (pasirinkimas\ ==\ 1)}
+\DoxyCodeLine{00110\ \ \ \ \ \ \ \ \ \ \ \ \ galutinis\ =\ s.getVidRez();}
+\DoxyCodeLine{00111\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}}
+\DoxyCodeLine{00112\ \ \ \ \ \ \ \ \ \ \ \ \ galutinis\ =\ s.getMedRez();}
+\DoxyCodeLine{00113\ }
+\DoxyCodeLine{00114\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (galutinis\ <\ 5.0)\ }
+\DoxyCodeLine{00115\ \ \ \ \ \ \ \ \ \ \ \ \ vargsiukai.push\_back(s);}
+\DoxyCodeLine{00116\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}\ }
+\DoxyCodeLine{00117\ \ \ \ \ \ \ \ \ \ \ \ \ kietiakai.push\_back(s);}
+\DoxyCodeLine{00118\ \ \ \ \ \}}
+\DoxyCodeLine{00119\ \}}
+\DoxyCodeLine{00120\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}
