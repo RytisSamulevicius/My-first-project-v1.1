@@ -15,6 +15,7 @@
  *
  * Realizuoja Rule of Three: kopijavimo konstruktorių,
  * kopijavimo priskyrimo operatorių ir destruktorių.
+ * Realizuoja bazinės Zmogus klasės virtualų metodą informacija().
  */
 class studentas : public Zmogus {
 private:
