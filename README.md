@@ -1,8 +1,83 @@
-# Studentų rezultatų apdorojimo programa
+# v2.0 – Abstrakti klasė, automatinis testavimas ir dokumentacija
+
+## 1. Užduoties aprašymas
+
+Pagrindinis v2.0 užduoties tikslas – išplėsti ankstesnę programos versiją, panaudojant objektinio programavimo principus, automatinius testus ir kodo dokumentavimą.
+
+Įgyvendinti reikalavimai:
+
+- Sukurta abstrakti bazinė klasė `Zmogus`, kurioje saugomi bendri žmogaus duomenys – vardas ir pavardė.
+- Klasė `Zmogus` turi virtualų destruktorių ir grynai virtualią funkciją `informacija()`.
+- Sukurta išvestinė klasė `studentas`, paveldinti klasę `Zmogus`.
+- Išsaugotas ankstesnėje versijoje įgyvendintas studentų pažymių apdorojimas ir galutinių rezultatų skaičiavimas.
+- Realizuoti kopijavimo konstruktorius, kopijavimo priskyrimo operatoriai ir destruktoriai (Rule of Three).
+- Įgyvendinti automatiniai vienetiniai testai naudojant „Catch2“ karkasą.
+- Parengta HTML dokumentacija naudojant „Doxygen“.
+
+## 2. Automatinis testavimas
+
+Automatiniams vienetiniams testams naudojamas „Catch2“ v3.8.1 karkasas, kuris integruotas į projektą naudojant CMake `FetchContent`.
+
+Sukurti 6 testai, tikrinantys:
+
+1. Numatytojo konstruktoriaus veikimą.
+2. Vidurkio ir medianos skaičiavimą.
+3. Studentą be namų darbų pažymių.
+4. Kopijavimo konstruktoriaus veikimą.
+5. Kopijavimo priskyrimo operatoriaus veikimą.
+6. Netinkamų pažymių įvedimo apdorojimą.
+
+Visi 6 testai sėkmingai įvykdyti.
+
+Testai leidžia automatiškai patikrinti, ar klasės veikia taip, kaip tikimasi, ir padeda pastebėti klaidas keičiant programos kodą.
+
+Testų paleidimas:
+
+```bash
+ctest --test-dir build-v2 --output-on-failure
+```
+Parametras `--output-on-failure` leidžia pamatyti išsamią informaciją apie testus, kurie nepraėjo.
+
+## 3. Doxygen dokumentacija
+
+Projekto kodas dokumentuotas naudojant „Doxygen“. Sugeneruota HTML formato dokumentacija, kurioje aprašytos pagrindinės klasės, jų atributai, metodai ir paveldėjimo ryšiai.
+
+Dokumentacija pateikta atskirame `doxygen/html` kataloge ir įkelta į GitHub repozitoriją.
+
+**Zmogus klasės dokumentacija:**
+
+<img width="3006" height="1402" alt="image" src="https://github.com/user-attachments/assets/a7487b75-c0ac-458d-ad0e-5245409a7306" />
+
+**studentas klasės dokumentacija:**
+
+<img width="2990" height="1574" alt="image" src="https://github.com/user-attachments/assets/61495f97-34f5-4c80-b346-25d3cd25cf3b" />
+
+## 4. Projekto kompiliavimas ir paleidimas
+
+Projektui kompiliuoti naudojamas CMake, o programos kodas parašytas C++17 standartu.
+
+**Kompiliavimas:**
+
+```bash
+cmake -S . -B build-v2 -DCMAKE_BUILD_TYPE=Release
+cmake --build build-v2
+```
+
+**Programos paleidimas:**
+
+```bash
+./build-v2/programa
+```
+
+## Projekto rezultatas
+
+v2.0 versijoje įgyvendinta abstrakti bazinė klasė ir jos paveldėjimas, išsaugotas ankstesnis programos funkcionalumas, sukurti automatiniai vienetiniai testai bei parengta HTML formato kodo dokumentacija.
+
 
 ## V0.1 – pradinė programos versija
 
 Šioje versijoje sukurta pradinė studentų rezultatų apdorojimo programa. Padaryta galimybė įvesti studentų duomenis rankiniu būdu arba generuoti juos atsitiktinai. Programa apskaičiuoja galutinius pažymius pagal namų darbų vidurkį arba medianą ir egzamino rezultatą. Taip pat galima išvesti studentų rezultatus į ekraną.
+
 
 ## V0.2 – darbas su failais ir duomenų generavimas
 
@@ -11,6 +86,7 @@
 ## Testavimų aprašymas
 
 V0.1 ir V0.2 versijose pagrindinis dėmesys buvo skiriamas programos funkcionalumui. Buvo tikrinama, ar teisingai įvedami ir generuojami duomenys, apskaičiuojami galutiniai pažymiai, suskirstomi studentai į grupes bei nuskaitomi ir įrašomi failai. Taip pat tikrintas rūšiavimo veikimas. Šiose versijose pagrindinis tikslas buvo užtikrinti, kad visos pagrindinės programos funkcijos veiktų teisingai.
+
 
 ## V0.3 – konteinerių našumo palyginimas
 
