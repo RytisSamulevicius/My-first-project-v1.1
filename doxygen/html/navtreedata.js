@@ -25,22 +25,22 @@
 var NAVTREE =
 [
   [ "Studentu ivertinimai", "index.html", [
-    [ "Classes", "annotated.html", [
-      [ "Class List", "annotated.html", "annotated_dup" ],
-      [ "Class Index", "classes.html", null ],
-      [ "Class Hierarchy", "hierarchy.html", "hierarchy" ],
-      [ "Class Members", "functions.html", [
-        [ "All", "functions.html", null ],
-        [ "Functions", "functions_func.html", null ],
-        [ "Variables", "functions_vars.html", null ],
-        [ "Related Symbols", "functions_rela.html", null ]
+    [ "Klasės", "annotated.html", [
+      [ "Klasės", "annotated.html", "annotated_dup" ],
+      [ "Klasės Indeksas", "classes.html", null ],
+      [ "Klasių hierarchija", "hierarchy.html", "hierarchy" ],
+      [ "Klasių Nariai", "functions.html", [
+        [ "Visi", "functions.html", null ],
+        [ "Funkcijos", "functions_func.html", null ],
+        [ "Kintamieji", "functions_vars.html", null ],
+        [ "Susiję Funkcijos", "functions_rela.html", null ]
       ] ]
     ] ],
-    [ "Files", "files.html", [
-      [ "File List", "files.html", "files_dup" ],
-      [ "File Members", "globals.html", [
-        [ "All", "globals.html", null ],
-        [ "Functions", "globals_func.html", null ]
+    [ "Failai", "files.html", [
+      [ "Failai", "files.html", "files_dup" ],
+      [ "Failų Nariai", "globals.html", [
+        [ "Visi", "globals.html", null ],
+        [ "Funkcijos", "globals_func.html", null ]
       ] ]
     ] ]
   ] ]
@@ -53,4 +53,4 @@ var NAVTREEINDEX =
 
 const SYNCONMSG = 'click to disable panel synchronization';
 const SYNCOFFMSG = 'click to enable panel synchronization';
-const LISTOFALLMEMBERS = 'List of all members';
+const LISTOFALLMEMBERS = 'Visų narių sąrašas';
